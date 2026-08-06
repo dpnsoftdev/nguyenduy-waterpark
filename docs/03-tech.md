@@ -54,9 +54,9 @@ Example
 
 projects/
 vinhome-grand-park/
-cover.webp
-gallery-01.webp
-gallery-02.webp
+cover.jpg
+gallery-01.jpg
+gallery-02.jpg
 
 Use
 
