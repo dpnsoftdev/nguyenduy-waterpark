@@ -376,7 +376,6 @@ export default function ProjectDetailPage({ params }: ProjectPageProps) {
           { label: "Liên hệ ngay", href: "/lien-he", variant: "primary" },
           { label: "Xem dự án khác", href: "/du-an", variant: "secondary" },
         ]}
-        gradient={`from-${status.color}-600 to-${status.color}-700`}
         background="white"
       />
     </main>
