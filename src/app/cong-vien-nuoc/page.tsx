@@ -32,16 +32,21 @@ const waterParkServices = [
   {
     id: "ho-tao-song",
     title: "Hồ Tạo Sóng",
-    description: "Hồ bơi tạo sóng hiện đại với công nghệ tiên tiến, mang lại trải nghiệm như tại bãi biển",
-    image: "/images/services/waterpark-hero.jpg",
+    description:
+      "Hồ bơi tạo sóng hiện đại với công nghệ tiên tiến, mang lại trải nghiệm như tại bãi biển",
+    image: "/images/services/cong-vien-nuoc/ho-tao-song/hero.jpg",
     href: "/cong-vien-nuoc/ho-tao-song",
-    features: ["Sóng cao tối đa 2.5m", "Diện tích rộng 1000m²", "Hệ thống an toàn tiêu chuẩn quốc tế"],
+    features: [
+      "Sóng cao tối đa 2.5m",
+      "Diện tích rộng 1000m²",
+      "Hệ thống an toàn tiêu chuẩn quốc tế",
+    ],
   },
   {
     id: "mang-truot-da-lan",
     title: "Máng Trượt Đa Làn",
     description: "Các loại máng trượt đa dạng từ tốc độ cao đến gia đình, phù hợp mọi lứa tuổi",
-    image: "/images/services/waterpark.jpg",
+    image: "/images/services/cong-vien-nuoc/mang-truot-da-lan/hero.jpg",
     href: "/cong-vien-nuoc/mang-truot-da-lan",
     features: ["Độ cao tối đa 25m", "Tốc độ 40km/h", "Chất liệu composite chống trơn trượt"],
   },
@@ -49,7 +54,7 @@ const waterParkServices = [
     id: "nha-lien-hoan",
     title: "Nhà Liên Hoàn",
     description: "Khu vui chơi đa tầng dành cho trẻ em với nhiều hoạt động hấp dẫn và an toàn",
-    image: "/images/services/construction.jpg",
+    image: "/images/services/cong-vien-nuoc/nha-lien-hoan/hero.jpg",
     href: "/cong-vien-nuoc/nha-lien-hoan",
     features: ["3-4 tầng vui chơi", "Chất liệu thân thiện trẻ em", "Hệ thống phun nước đa dạng"],
   },
@@ -57,7 +62,7 @@ const waterParkServices = [
     id: "song-luoi",
     title: "Sông Lười",
     description: "Dòng sông nhân tạo chảy êm đềm để thư giãn và tận hưởng không gian yên tĩnh",
-    image: "/images/services/landscape.jpg",
+    image: "/images/services/cong-vien-nuoc/song-luoi/hero.jpg",
     href: "/cong-vien-nuoc/song-luoi",
     features: ["Chiều dài 500-800m", "Độ sâu 1.2m", "Tốc độ chảy 0.5m/s"],
   },
@@ -121,7 +126,7 @@ export default function WaterParkPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           {/* Background Image */}
           <div className="absolute inset-0 -z-10">
@@ -135,7 +140,7 @@ export default function WaterParkPage() {
             <div className="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-800/70 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               <div className="inline-flex items-center rounded-full bg-white/10 px-6 py-3 text-sm font-semibold backdrop-blur-sm">
                 <Waves className="mr-2 h-5 w-5" />
@@ -151,7 +156,8 @@ export default function WaterParkPage() {
               </h1>
 
               <p className="mx-auto max-w-3xl text-lg leading-relaxed text-blue-100 sm:text-xl">
-                Thiết kế và thi công công viên nước hiện đại với công nghệ tiên tiến, đảm bảo an toàn và mang lại trải nghiệm giải trí tuyệt vời cho mọi lứa tuổi.
+                Thiết kế và thi công công viên nước hiện đại với công nghệ tiên tiến, đảm bảo an
+                toàn và mang lại trải nghiệm giải trí tuyệt vời cho mọi lứa tuổi.
               </p>
 
               <div className="flex flex-col gap-4 pt-4 sm:flex-row sm:justify-center">
@@ -161,7 +167,11 @@ export default function WaterParkPage() {
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </Button>
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="border-white text-white hover:bg-white/10"
+                >
                   <Link href="/lien-he" className="flex items-center gap-2">
                     Tư vấn miễn phí
                   </Link>
@@ -189,7 +199,8 @@ export default function WaterParkPage() {
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
-                Chúng tôi cung cấp đầy đủ các dịch vụ từ thiết kế đến thi công và vận hành công viên nước
+                Chúng tôi cung cấp đầy đủ các dịch vụ từ thiết kế đến thi công và vận hành công viên
+                nước
               </p>
             </div>
           </div>
@@ -211,7 +222,7 @@ export default function WaterParkPage() {
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 50vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
-                  
+
                   {/* Floating title */}
                   <div className="absolute bottom-4 left-4 right-4">
                     <h3 className="text-2xl font-bold text-white">{service.title}</h3>
@@ -264,7 +275,8 @@ export default function WaterParkPage() {
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
-                Mọi công trình của chúng tôi đều tuân thủ nghiêm ngặt các tiêu chuẩn an toàn và chất lượng quốc tế
+                Mọi công trình của chúng tôi đều tuân thủ nghiêm ngặt các tiêu chuẩn an toàn và chất
+                lượng quốc tế
               </p>
             </div>
           </div>
@@ -349,9 +361,7 @@ export default function WaterParkPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Tại Sao Chọn
-                <br />
-                <span className="text-purple-600">Nguyễn Duy?</span>
+                Tại Sao Chọn <span className="text-purple-600">Nguyễn Duy?</span>
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -382,20 +392,20 @@ export default function WaterParkPage() {
         title="Bạn muốn xây dựng công viên nước?"
         description="Liên hệ với chúng tôi ngay để nhận tư vấn miễn phí và báo giá chi tiết từ đội ngũ chuyên gia hàng đầu."
         buttons={[
-          { 
-            label: "Tư vấn miễn phí", 
-            href: "/lien-he", 
+          {
+            label: "Tư vấn miễn phí",
+            href: "/lien-he",
             variant: "primary",
             icon: <ArrowRight className="h-4 w-4" />,
-            iconDirection: "right"
+            iconDirection: "right",
           },
-          { 
-            label: "Xem dự án đã thực hiện", 
-            href: "/du-an", 
-            variant: "secondary"
+          {
+            label: "Xem dự án đã thực hiện",
+            href: "/du-an",
+            variant: "secondary",
           },
         ]}
-        gradient="from-cyan-600 to-blue-700"
+        gradientType="aqua"
       />
     </main>
   );

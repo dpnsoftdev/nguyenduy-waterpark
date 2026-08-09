@@ -1,22 +1,18 @@
 import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowRight,
-  Droplets,
-  Leaf,
-  Fish,
-  Users,
-  CheckCircle,
-  Beaker,
-  Heart,
-  Zap,
-  Sun,
-} from "lucide-react";
+import { ArrowRight, Droplets, Leaf, Fish, CheckCircle, Heart, Zap, Sun } from "lucide-react";
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
-import { Button } from "@/components/ui/button";
+import {
+  ecoPoolTypes,
+  aquaticPlants,
+  filtrationSystem,
+  operationalAdvantages,
+  seasonalCare,
+  technicalSpecs,
+} from "./data";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Hồ Bơi Sinh Thái - Hồ Bơi Tự Nhiên Không Hóa Chất | Nguyễn Duy",
@@ -41,98 +37,7 @@ export const metadata: Metadata = generateSEOMetadata({
   canonical: "https://nguyenduy.com.vn/ho-va-nui/ho-boi-sinh-thai",
 });
 
-const ecoPoolTypes = [
-  {
-    type: "Natural Pool",
-    title: "Hồ Bơi Tự Nhiên Hoàn Toàn",
-    description: "Thiết kế mô phỏng hồ nước tự nhiên với cảnh quan xung quanh hoàn toàn xanh",
-    image: "/images/services/eco-pool.jpg",
-    features: [
-      "100% thực vật thủy sinh",
-      "Không có hóa chất",
-      "Cảm giác bơi trong hồ núi",
-      "Đa dạng sinh học cao",
-    ],
-    swimArea: "60-70%",
-    regenerationArea: "30-40%",
-  },
-  {
-    type: "Bio Pool",
-    title: "Hồ Bơi Sinh Học Hiện Đại",
-    description: "Kết hợp giữa công nghệ lọc sinh học hiện đại và thiết kế thẩm mỹ đương đại",
-    image: "/images/services/mountain-lake-hero.jpg",
-    features: [
-      "Thiết kế hiện đại",
-      "Hệ thống lọc tự động",
-      "Khu vực bơi rõ ràng",
-      "Bảo trì dễ dàng",
-    ],
-    swimArea: "70-80%",
-    regenerationArea: "20-30%",
-  },
-];
-
-const filtrationSystem = [
-  {
-    zone: "Khu vực bơi",
-    title: "Swimming Zone",
-    description: "Khu vực bơi chính với nước trong suốt như pha lê",
-    depth: "1.2-2.5m",
-    functions: [
-      "Bơi lội và vui chơi",
-      "Nước luôn trong suốt",
-      "Nhiệt độ ổn định",
-      "An toàn tuyệt đối",
-    ],
-  },
-  {
-    zone: "Khu vực tái tạo",
-    title: "Regeneration Zone",
-    description: "Khu vực thực vật thủy sinh lọc nước tự nhiên",
-    depth: "0.3-1.0m",
-    functions: [
-      "Lọc nước sinh học",
-      "Hấp thụ chất dinh dưỡng",
-      "Sản xuất oxy",
-      "Tạo môi trường sống",
-    ],
-  },
-  {
-    zone: "Khu vực cảnh quan",
-    title: "Landscape Zone",
-    description: "Khu vực cây thủy sinh tạo cảnh quan và lọc nước",
-    depth: "0.1-0.5m",
-    functions: ["Tạo cảnh quan đẹp", "Lọc bước đầu", "Thu hút động vật", "Điều hòa nhiệt độ"],
-  },
-];
-
-const aquaticPlants = [
-  {
-    category: "Thực vật nổi",
-    plants: [
-      { name: "Súng", function: "Hấp thụ nitrat mạnh" },
-      { name: "Bèo tai chuột", function: "Lọc nước nhanh" },
-      { name: "Lục bình", function: "Làm đẹp mặt nước" },
-    ],
-  },
-  {
-    category: "Thực vật chìm",
-    plants: [
-      { name: "Cỏ tảo", function: "Sản xuất oxy" },
-      { name: "Rong đuôi cáo", function: "Ổn định pH" },
-      { name: "Cỏ nước", function: "Hấp thụ phosphat" },
-    ],
-  },
-  {
-    category: "Thực vật bờ",
-    plants: [
-      { name: "Cỏ lau", function: "Lọc cơ học" },
-      { name: "Cây sậy", function: "Ổn định bờ" },
-      { name: "Hoa loa kèn", function: "Tạo cảnh quan" },
-    ],
-  },
-];
-const healthBenefits = [
+export const healthBenefits = [
   {
     benefit: "An toàn cho da",
     description: "Không có chlorine và hóa chất, an toàn cho làn da nhạy cảm và trẻ em",
@@ -155,89 +60,11 @@ const healthBenefits = [
   },
 ];
 
-const operationalAdvantages = [
-  "Chi phí vận hành thấp hơn 60% so với hồ bơi thông thường",
-  "Không cần mua và sử dụng hóa chất định kỳ",
-  "Hệ thống tự làm sạch, ít bảo trì hơn",
-  "Tiết kiệm năng lượng nhờ tuần hoàn tự nhiên",
-  "Tuổi thọ cao, có thể sử dụng 30+ năm",
-  "Tăng giá trị bất động sản đáng kể",
-];
-
-const technicalSpecs = [
-  {
-    category: "Thông số thiết kế",
-    specs: [
-      { label: "Diện tích tối thiểu", value: "80 m²" },
-      { label: "Diện tích tối đa", value: "2000 m²" },
-      { label: "Độ sâu khu bơi", value: "1.2-2.5 m" },
-      { label: "Độ sâu khu lọc", value: "0.3-1.0 m" },
-    ],
-  },
-  {
-    category: "Hệ thống lọc sinh học",
-    specs: [
-      { label: "Thể tích lọc", value: "30-40% tổng thể tích" },
-      { label: "Tuần hoàn nước", value: "1-2 lần/ngày" },
-      { label: "Công suất bơm", value: "0.5-3 kW" },
-      { label: "Hiệu suất lọc", value: "95-99%" },
-    ],
-  },
-  {
-    category: "Chất lượng nước",
-    specs: [
-      { label: "Độ trong", value: "2-3 m" },
-      { label: "pH ổn định", value: "7.0-7.8" },
-      { label: "Nhiệt độ", value: "18-28°C" },
-      { label: "Vi sinh vật", value: "An toàn hoàn toàn" },
-    ],
-  },
-];
-
-const seasonalCare = [
-  {
-    season: "Mùa xuân",
-    activities: [
-      "Làm sạch lá cây rụng mùa đông",
-      "Kiểm tra và khởi động hệ thống",
-      "Trồng bổ sung thực vật mới",
-      "Điều chỉnh pH nước",
-    ],
-  },
-  {
-    season: "Mùa hè",
-    activities: [
-      "Kiểm tra chất lượng nước hàng tuần",
-      "Cắt tỉa thực vật thủy sinh",
-      "Bổ sung nước do bốc hơi",
-      "Kiểm tra hệ thống tuần hoàn",
-    ],
-  },
-  {
-    season: "Mùa thu",
-    activities: [
-      "Dọn lá cây rụng hàng ngày",
-      "Chuẩn bị cho mùa đông",
-      "Giảm thức ăn cho cá (nếu có)",
-      "Kiểm tra thiết bị bảo ôn",
-    ],
-  },
-  {
-    season: "Mùa đông",
-    activities: [
-      "Bảo vệ thực vật khỏi lạnh",
-      "Giảm tần suất tuần hoàn",
-      "Kiểm tra độ đóng băng",
-      "Bảo trì thiết bị",
-    ],
-  },
-];
-
 export default function EcoSwimmingPoolPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
@@ -250,7 +77,7 @@ export default function EcoSwimmingPoolPage() {
             <div className="absolute inset-0 bg-gradient-to-r from-emerald-900/90 via-green-800/80 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               <nav className="text-sm text-emerald-200">
                 <Link href="/ho-va-nui" className="hover:text-white">
@@ -662,7 +489,6 @@ export default function EcoSwimmingPoolPage() {
             variant: "secondary",
           },
         ]}
-        gradient="from-emerald-600 to-green-700"
       />
     </main>
   );

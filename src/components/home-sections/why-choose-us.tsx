@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Award, Shield, Users, Clock, Wrench, DollarSign, CheckCircle, Phone } from "lucide-react";
 
 import { Section } from "@/components/layout/section";
+import { Button } from "@/components/ui/button";
 import { whyChooseUs, companyInfo } from "@/data/company";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { fadeInUp, staggerContainer, staggerItem, scaleIn } from "@/utils/animations";
@@ -130,18 +131,14 @@ export function WhyChooseUs() {
               </p>
 
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
-                <div className="group rounded-full bg-white/10 p-1 backdrop-blur-sm transition-all duration-300 hover:bg-white/20">
-                  <button className="w-full transform rounded-full bg-white px-8 py-4 text-lg font-semibold text-blue-600 transition-all duration-300 hover:bg-gray-50 group-hover:scale-105">
-                    <Phone className="mr-2 inline h-5 w-5" />
-                    {companyInfo.hotline}
-                  </button>
-                </div>
+                <Button variant="hero-dark" size="lg">
+                  <Phone className="mr-2 h-5 w-5" />
+                  {companyInfo.hotline}
+                </Button>
 
-                <div className="group rounded-full bg-white/10 p-1 backdrop-blur-sm transition-all duration-300 hover:bg-white/20">
-                  <button className="w-full transform rounded-full border-2 border-white bg-transparent px-8 py-4 text-lg font-semibold text-white transition-all duration-300 hover:bg-white hover:text-blue-600 group-hover:scale-105">
-                    Nhận báo giá
-                  </button>
-                </div>
+                <Button variant="outline-dark" size="lg">
+                  Nhận báo giá
+                </Button>
               </div>
 
               {/* Trust Indicators */}

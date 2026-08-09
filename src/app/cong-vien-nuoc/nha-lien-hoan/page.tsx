@@ -15,7 +15,6 @@ import {
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
-import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Nhà Liên Hoàn - Khu Vui Chơi Đa Tầng An Toàn Cho Trẻ Em | Nguyễn Duy",
@@ -156,11 +155,11 @@ export default function MultiLevelPlayPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/construction.jpg"
+              src="/images/services/cong-vien-nuoc/nha-lien-hoan/hero.jpg"
               alt="Nhà liên hoàn khu vui chơi trẻ em"
               fill
               className="object-cover"
@@ -169,7 +168,7 @@ export default function MultiLevelPlayPage() {
             <div className="absolute inset-0 bg-gradient-to-r from-green-900/90 via-emerald-800/80 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               <nav className="text-sm text-green-200">
                 <Link href="/cong-vien-nuoc" className="hover:text-white">
@@ -211,9 +210,7 @@ export default function MultiLevelPlayPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Ba Tầng
-                <br />
-                <span className="text-green-600">Phiêu Lưu</span>
+                Ba Tầng <span className="text-green-600">Phiêu Lưu</span>
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -320,9 +317,7 @@ export default function MultiLevelPlayPage() {
                 Tiêu chuẩn an toàn
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                An Toàn
-                <br />
-                <span className="text-red-600">Cho Trẻ Em</span>
+                An Toàn <span className="text-red-600">Cho Trẻ Em</span>
               </h2>
             </div>
           </div>
@@ -355,9 +350,7 @@ export default function MultiLevelPlayPage() {
                 Lợi ích phát triển
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Phát Triển
-                <br />
-                <span className="text-purple-600">Toàn Diện</span>
+                Phát Triển <span className="text-purple-600">Toàn Diện</span>
               </h2>
               <p className="text-lg leading-relaxed text-gray-600">
                 Vui chơi có ý nghĩa, góp phần phát triển thể chất và tinh thần cho trẻ em
@@ -389,9 +382,7 @@ export default function MultiLevelPlayPage() {
                 Thông số kỹ thuật
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Chi Tiết
-                <br />
-                <span className="text-orange-600">Kỹ Thuật</span>
+                Chi Tiết <span className="text-orange-600">Kỹ Thuật</span>
               </h2>
             </div>
           </div>
@@ -422,7 +413,7 @@ export default function MultiLevelPlayPage() {
       </Section>
 
       {/* Navigation to other services */}
-      <Section padding="xl" background="white">
+      {/* <Section padding="xl" background="white">
         <div className="space-y-8">
           <h2 className="text-center text-3xl font-bold text-gray-900">Các Dịch Vụ Khác</h2>
           <div className="grid gap-6 md:grid-cols-3">
@@ -455,7 +446,7 @@ export default function MultiLevelPlayPage() {
             </Link>
           </div>
         </div>
-      </Section>
+      </Section> */}
 
       {/* CTA Section */}
       <CTASection
@@ -475,7 +466,7 @@ export default function MultiLevelPlayPage() {
             variant: "secondary",
           },
         ]}
-        gradient="from-green-600 to-emerald-700"
+        gradientType="sage"
       />
     </main>
   );

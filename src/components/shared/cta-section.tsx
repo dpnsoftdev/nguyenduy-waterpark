@@ -10,86 +10,133 @@ interface CTAButton {
   iconDirection?: "left" | "right";
 }
 
+export type CTAGradientType =
+  | "default"
+  | "sky"
+  | "mint"
+  | "sage"
+  | "lavender"
+  | "peach"
+  | "sunrise"
+  | "rose"
+  | "aqua"
+  | "slate"
+  | "sand"
+  | "ice"
+  | "cream";
+
 interface CTASectionProps {
   title: string;
   description: string;
   buttons: CTAButton[];
-  gradient?: string;
+  gradientType?: CTAGradientType;
   background?: "white" | "muted" | "transparent";
-  textColor?: string;
   className?: string;
+  padding?: "none" | "sm" | "md" | "lg" | "xl";
 }
 
-/**
- * CTASection - A reusable call-to-action section component
- *
- * @param title - The main heading text
- * @param description - The description text
- * @param buttons - Array of button configurations
- * @param gradient - Tailwind gradient classes (default: "from-blue-600 to-blue-700")
- * @param background - Background style for the Section component
- * @param textColor - Color for description text (default: varies by gradient)
- * @param className - Additional classes for the wrapper
- *
- * @example
- * <CTASection
- *   title="Bạn cần dịch vụ của chúng tôi?"
- *   description="Liên hệ với chúng tôi ngay để nhận tư vấn miễn phí từ đội ngũ chuyên gia."
- *   buttons={[
- *     { label: "Liên hệ ngay", href: "/lien-he", variant: "primary" },
- *     { label: "Xem dự án", href: "/du-an", variant: "secondary" }
- *   ]}
- *   gradient="from-blue-600 to-blue-700"
- * />
- */
+const gradientStyles: Record<
+  CTAGradientType,
+  {
+    background: string;
+    description: string;
+    decoration: string;
+  }
+> = {
+  default: {
+    background: "from-green-50 to-blue-50",
+    description: "text-slate-700",
+    decoration: "",
+  },
+
+  sky: {
+    background: "from-sky-50 to-blue-50",
+    description: "text-slate-700",
+    decoration: "bg-sky-900/5",
+  },
+
+  mint: {
+    background: "from-emerald-50 to-cyan-50",
+    description: "text-slate-700",
+    decoration: "bg-emerald-900/5",
+  },
+
+  sage: {
+    background: "from-green-50 to-lime-50",
+    description: "text-slate-700",
+    decoration: "bg-green-900/5",
+  },
+
+  lavender: {
+    background: "from-violet-50 to-blue-50",
+    description: "text-slate-700",
+    decoration: "bg-violet-900/5",
+  },
+
+  peach: {
+    background: "from-orange-50 to-rose-50",
+    description: "text-slate-700",
+    decoration: "bg-orange-900/5",
+  },
+
+  sunrise: {
+    background: "from-amber-50 to-orange-50",
+    description: "text-slate-700",
+    decoration: "bg-amber-900/5",
+  },
+
+  rose: {
+    background: "from-rose-50 to-pink-50",
+    description: "text-slate-700",
+    decoration: "bg-rose-900/5",
+  },
+
+  aqua: {
+    background: "from-cyan-50 to-teal-50",
+    description: "text-slate-700",
+    decoration: "bg-cyan-900/5",
+  },
+
+  slate: {
+    background: "from-slate-50 to-blue-50",
+    description: "text-slate-700",
+    decoration: "bg-slate-900/5",
+  },
+
+  sand: {
+    background: "from-amber-50 to-stone-50",
+    description: "text-slate-700",
+    decoration: "bg-stone-900/5",
+  },
+
+  ice: {
+    background: "from-cyan-50 to-indigo-50",
+    description: "text-slate-700",
+    decoration: "bg-indigo-900/5",
+  },
+
+  cream: {
+    background: "from-yellow-50 to-orange-50",
+    description: "text-slate-700",
+    decoration: "bg-orange-900/5",
+  },
+};
+
 export function CTASection({
   title,
   description,
   buttons,
-  gradient = "from-blue-600 to-blue-700",
-  background = "white",
-  textColor,
-  className,
+  gradientType = "default",
+  background = "transparent",
+  className = "",
+  padding = "xl",
 }: CTASectionProps) {
-  // Determine text color based on gradient
-  const getDescriptionColor = () => {
-    if (textColor) return textColor;
-    if (gradient.includes("teal") || gradient.includes("cyan")) {
-      return "text-teal-100";
-    }
-    if (gradient.includes("green") || gradient.includes("emerald")) {
-      return "text-green-100";
-    }
-    if (gradient.includes("orange")) {
-      return "text-orange-100";
-    }
-    if (gradient.includes("gray")) {
-      return "text-gray-300";
-    }
-    return "text-blue-100";
-  };
-
-  // Determine button text color for primary variant
-  const getButtonTextColor = () => {
-    if (gradient.includes("teal") || gradient.includes("cyan")) {
-      return "text-teal-600";
-    }
-    if (gradient.includes("green") || gradient.includes("emerald")) {
-      return "text-green-600";
-    }
-    if (gradient.includes("orange")) {
-      return "text-orange-600";
-    }
-    if (gradient.includes("gray")) {
-      return "text-gray-900";
-    }
-    return "text-blue-600";
-  };
+  const gradient = gradientStyles[gradientType];
 
   return (
-    <Section padding="xl" background={background} className={className}>
+    <Section padding={padding} background={background} className={className}>
       <div
-        className={`bg-gradient-to-r ${gradient} relative w-full max-w-full overflow-hidden rounded-lg p-4 text-white sm:rounded-2xl sm:p-6 md:rounded-3xl md:p-8 lg:p-12 xl:p-16`}
+        className={`relative w-full max-w-full overflow-hidden rounded-lg bg-gradient-to-r ${gradient.background} p-4 text-slate-900 sm:rounded-2xl sm:p-6 md:rounded-3xl md:p-8 lg:p-12 xl:p-16`}
       >
         {/* Background Pattern */}
         <div className="bg-grid-pattern absolute inset-0 opacity-10" />
@@ -101,7 +148,7 @@ export function CTASection({
           </h2>
 
           <p
-            className={`text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl ${getDescriptionColor()} leading-relaxed`}
+            className={`text-xs leading-relaxed sm:text-sm md:text-base lg:text-lg xl:text-xl ${gradient.description}`}
           >
             {description}
           </p>
@@ -111,12 +158,7 @@ export function CTASection({
               <Button
                 key={index}
                 size="lg"
-                variant={button.variant === "secondary" ? "outline" : "secondary"}
-                className={
-                  button.variant === "secondary"
-                    ? "w-full rounded-full border-2 border-white/30 px-4 py-2 text-xs font-semibold text-white hover:bg-white/10 sm:w-auto sm:px-6 sm:py-3 sm:text-sm md:px-8 md:py-4 md:text-base lg:text-lg"
-                    : `w-full bg-white ${getButtonTextColor()} rounded-full px-4 py-2 text-xs font-semibold hover:bg-gray-50 sm:w-auto sm:px-6 sm:py-3 sm:text-sm md:px-8 md:py-4 md:text-base lg:text-lg`
-                }
+                variant={button.variant === "secondary" ? "hero-outline" : "hero"}
               >
                 <Link
                   href={button.href}
@@ -133,8 +175,13 @@ export function CTASection({
         </div>
 
         {/* Decorative Elements */}
-        <div className="absolute right-1 top-1 h-8 w-8 rounded-full bg-white/10 sm:right-2 sm:top-2 sm:h-12 sm:w-12 md:right-4 md:top-4 md:h-20 md:w-20" />
-        <div className="absolute bottom-1 left-1 h-6 w-6 rounded-full bg-white/10 sm:bottom-2 sm:left-2 sm:h-10 sm:w-10 md:bottom-4 md:left-4 md:h-16 md:w-16" />
+        <div
+          className={`absolute right-1 top-1 h-8 w-8 rounded-full sm:right-2 sm:top-2 sm:h-12 sm:w-12 md:right-4 md:top-4 md:h-20 md:w-20 ${gradient.decoration}`}
+        />
+
+        <div
+          className={`absolute bottom-1 left-1 h-6 w-6 rounded-full sm:bottom-2 sm:left-2 sm:h-10 sm:w-10 md:bottom-4 md:left-4 md:h-16 md:w-16 ${gradient.decoration}`}
+        />
       </div>
     </Section>
   );

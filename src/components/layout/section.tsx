@@ -8,7 +8,8 @@ interface SectionProps {
   containerClassName?: string;
   id?: string;
   padding?: "none" | "sm" | "md" | "lg" | "xl";
-  background?: "transparent" | "muted" | "white" | "primary";
+  background?:
+    "transparent" | "muted" | "white" | "primary" | "soft" | "subtle" | "dark" | "secondary";
 }
 
 export const Section = forwardRef<HTMLElement, SectionProps>(
@@ -26,9 +27,13 @@ export const Section = forwardRef<HTMLElement, SectionProps>(
 
     const backgroundClasses = {
       transparent: "",
-      muted: "bg-muted/50",
-      white: "bg-background",
+      muted: "bg-[#FAF9F6]",
       primary: "bg-primary-50",
+      secondary: "bg-blue-50",
+      white: "bg-white",
+      soft: "bg-[#FAF9F6]",
+      subtle: "bg-[#F3F1EC]",
+      dark: "bg-[#202020] text-white",
     };
 
     return (

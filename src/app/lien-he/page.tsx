@@ -101,10 +101,7 @@ export default function ContactPage() {
             </p>
           </div>
         </div>
-      </Section>
 
-      {/* Contact Methods */}
-      <Section padding="xl" background="muted" className="relative overflow-hidden">
         <div className="space-y-16">
           {/* Contact Methods Grid */}
           <div className="grid gap-8 md:grid-cols-3">
@@ -112,7 +109,7 @@ export default function ContactPage() {
               const IconComponent = method.icon;
               return (
                 <Link key={method.id} href={method.link} target="_blank" rel="noopener noreferrer">
-                  <div className="h-full cursor-pointer rounded-2xl bg-white p-8 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                  <div className="h-full cursor-pointer overflow-hidden rounded-2xl bg-blue-50 p-8 shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
                     <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-100">
                       <IconComponent className="h-7 w-7 text-blue-600" />
                     </div>
@@ -133,7 +130,7 @@ export default function ContactPage() {
       </Section>
 
       {/* Business Hours */}
-      <Section padding="xl" background="white" className="relative overflow-hidden">
+      <Section padding="xl" background="soft" className="relative overflow-hidden">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Hours */}
           <div className="space-y-8">
@@ -187,16 +184,14 @@ export default function ContactPage() {
                 rows={4}
                 className="w-full rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600"
               />
-              <Button className="w-full rounded-lg bg-blue-600 py-3 text-lg font-semibold text-white hover:bg-blue-700">
-                Gửi tin nhắn
-              </Button>
+              <Button className="w-full">Gửi tin nhắn</Button>
             </div>
           </div>
         </div>
       </Section>
 
       {/* Offices */}
-      <Section padding="xl" background="muted" className="relative overflow-hidden">
+      <Section padding="xl" background="white" className="relative overflow-hidden">
         <div className="space-y-16">
           {/* Header */}
           <div className="mx-auto max-w-3xl text-center">
@@ -276,7 +271,7 @@ export default function ContactPage() {
       </Section>
 
       {/* Full Contact Form */}
-      <Section padding="xl" background="white" className="relative overflow-hidden">
+      <Section padding="xl" background="subtle" className="relative overflow-hidden">
         <div className="space-y-12">
           {/* Header */}
           <div className="mx-auto max-w-3xl text-center">

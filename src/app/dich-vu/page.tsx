@@ -145,7 +145,7 @@ export default function ServicesPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Tại Sao Chọn Dịch Vụ Của Chúng Tôi?
+                Dịch vụ tại Nguyễn Duy
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -182,7 +182,7 @@ export default function ServicesPage() {
 
       {/* Service Process Section */}
       <Section padding="xl" background="muted" className="relative overflow-hidden">
-        <div className="space-y-16">
+        <div className="space-y-16 pb-16">
           {/* Header */}
           <div className="mx-auto max-w-3xl text-center">
             <div className="space-y-6">
@@ -239,17 +239,18 @@ export default function ServicesPage() {
             ))}
           </div>
         </div>
-      </Section>
 
-      {/* CTA Section */}
-      <CTASection
-        title="Bạn cần dịch vụ của chúng tôi?"
-        description="Liên hệ với chúng tôi ngay để nhận tư vấn miễn phí từ đội ngũ chuyên gia."
-        buttons={[
-          { label: "Liên hệ ngay", href: "/lien-he", variant: "primary" },
-          { label: "Xem dự án", href: "/du-an", variant: "secondary" },
-        ]}
-      />
+        {/* CTA Section */}
+        <CTASection
+          padding="none"
+          title="Bạn cần dịch vụ của chúng tôi?"
+          description="Liên hệ với chúng tôi ngay để nhận tư vấn miễn phí từ đội ngũ chuyên gia."
+          buttons={[
+            { label: "Liên hệ ngay", href: "/lien-he", variant: "primary" },
+            { label: "Xem dự án", href: "/du-an", variant: "secondary" },
+          ]}
+        />
+      </Section>
     </main>
   );
 }

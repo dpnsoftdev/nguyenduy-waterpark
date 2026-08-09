@@ -1,4 +1,4 @@
-import { HeroBanner } from "@/components/layout/hero-banner";
+import { HeroBanner } from "@/components/shared/hero-banner";
 import { CompanyIntroduction } from "@/components/home-sections/company-introduction";
 import { CoreServices } from "@/components/home-sections/core-services";
 import { FeaturedProjects } from "@/components/home-sections/featured-projects";

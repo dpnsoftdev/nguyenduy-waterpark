@@ -1,11 +1,11 @@
 import { Metadata } from "next";
-import Link from "next/link";
 import Image from "next/image";
 import { TreePine, Wind, Flower, Umbrella, Heart, Zap } from "lucide-react";
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { greenParkData, ecoResortSEOKeywords } from "@/data/eco-resort";
 import { CTASection } from "@/components/shared";
+import { Breadcrumb } from "@/components/shared/breadcrumb";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Công Viên Cây Xanh - Thiết Kế Rừng Đô Thị & Không Gian Xanh | Nguyễn Duy",
@@ -28,17 +28,21 @@ export default function GreenParkPage() {
     <main className="min-h-screen">
       {/* Breadcrumb Navigation */}
       <Section padding="sm" background="muted" className="pt-24 sm:pt-28">
-        <nav className="flex items-center space-x-2 text-sm">
-          <Link href="/" className="text-gray-500 hover:text-gray-700">
-            Trang chủ
-          </Link>
-          <span className="text-gray-400">/</span>
-          <Link href="/eco-resort" className="text-gray-500 hover:text-gray-700">
-            Eco Resort
-          </Link>
-          <span className="text-gray-400">/</span>
-          <span className="font-medium text-gray-900">Công Viên Cây Xanh</span>
-        </nav>
+        <Breadcrumb
+          items={[
+            {
+              label: "Trang chủ",
+              href: "/",
+            },
+            {
+              label: "Eco Resort",
+              href: "/eco-resort",
+            },
+            {
+              label: "Công Viên Cây Xanh",
+            },
+          ]}
+        />
       </Section>
 
       {/* Hero Section with Image */}
@@ -120,7 +124,7 @@ export default function GreenParkPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Nguyên Tắc Thiết Kế Công Viên Xanh
+                Nguyên Tắc Thiết Kế Công Viên Cây Xanh
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -164,7 +168,7 @@ export default function GreenParkPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Quy Trình Xây Dựng Công Viên Xanh
+                Quy Trình Xây Dựng Công Viên Cây Xanh
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -304,17 +308,40 @@ export default function GreenParkPage() {
 
           {/* Stats Grid */}
           <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-3">
+            {/* 1 */}
             <div className="rounded-2xl bg-gradient-to-br from-emerald-50 to-green-50 p-8 text-center">
               <div className="mb-2 text-4xl font-bold text-emerald-600">30%</div>
               <p className="font-medium text-gray-700">Giảm nhiệt độ đô thị</p>
             </div>
+
+            {/* 2 */}
             <div className="rounded-2xl bg-gradient-to-br from-blue-50 to-cyan-50 p-8 text-center">
               <div className="mb-2 text-4xl font-bold text-blue-600">40%</div>
               <p className="font-medium text-gray-700">Cải thiện chất lượng không khí</p>
             </div>
+
+            {/* 3 */}
             <div className="rounded-2xl bg-gradient-to-br from-green-50 to-teal-50 p-8 text-center">
               <div className="mb-2 text-4xl font-bold text-green-600">50%</div>
               <p className="font-medium text-gray-700">Tăng giá trị bất động sản</p>
+            </div>
+
+            {/* 4 */}
+            <div className="rounded-2xl bg-gradient-to-br from-cyan-50 to-blue-50 p-8 text-center">
+              <div className="mb-2 text-4xl font-bold text-cyan-600">15–20°C</div>
+              <p className="font-medium text-gray-700">Mức giảm nhiệt độ bề mặt</p>
+            </div>
+
+            {/* 5 */}
+            <div className="rounded-2xl bg-gradient-to-br from-lime-50 to-green-50 p-8 text-center">
+              <div className="mb-2 text-4xl font-bold text-lime-600">10–15 m²</div>
+              <p className="font-medium text-gray-700">Không gian xanh đề xuất/người</p>
+            </div>
+
+            {/* 6 */}
+            <div className="rounded-2xl bg-gradient-to-br from-teal-50 to-emerald-50 p-8 text-center">
+              <div className="mb-2 text-4xl font-bold text-teal-600">5–10 dB</div>
+              <p className="font-medium text-gray-700">Giảm tiếng ồn nhờ cây xanh</p>
             </div>
           </div>
         </div>
@@ -366,7 +393,6 @@ export default function GreenParkPage() {
         title="Xây Dựng Công Viên Xanh Phát Triển Cộng Đồng"
         description="Liên hệ với chúng tôi để nhận tư vấn miễn phí về quy hoạch và xây dựng công viên cây xanh đô thị bền vững"
         buttons={[{ label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" }]}
-        gradient="from-teal-600 to-cyan-600"
       />
     </main>
   );

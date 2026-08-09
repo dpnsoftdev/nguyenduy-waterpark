@@ -225,7 +225,7 @@ export default function CompanyProfilePage() {
 
       {/* Team & Resources Section */}
       <Section padding="xl" background="muted" className="relative overflow-hidden">
-        <div className="space-y-16">
+        <div className="space-y-16 pb-16">
           {/* Header */}
           <div className="mx-auto max-w-3xl text-center">
             <div className="space-y-6">
@@ -270,20 +270,20 @@ export default function CompanyProfilePage() {
             ))}
           </div>
         </div>
-      </Section>
 
-      {/* CTA Section */}
-      <CTASection
-        title="Hợp tác với chúng tôi"
-        description="Liên hệ với chúng tôi ngay để thảo luận về dự án của bạn. Đội ngũ chuyên gia chúng tôi
+        {/* CTA Section */}
+        <CTASection
+          title="Hợp tác với chúng tôi"
+          description="Liên hệ với chúng tôi ngay để thảo luận về dự án của bạn. Đội ngũ chuyên gia chúng tôi
               sẵn sàng cung cấp tư vấn miễn phí."
-        buttons={[
-          { label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" },
-          { label: "Tìm hiểu thêm", href: "/gioi-thieu", variant: "secondary" },
-        ]}
-        gradient="from-blue-600 to-blue-700"
-        background="white"
-      />
+          buttons={[
+            { label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" },
+            { label: "Tìm hiểu thêm", href: "/gioi-thieu", variant: "secondary" },
+          ]}
+          gradientType="peach"
+          padding="none"
+        />
+      </Section>
     </main>
   );
 }

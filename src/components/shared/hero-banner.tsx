@@ -9,7 +9,7 @@ import { fadeInUp, staggerContainer, staggerItem } from "@/utils/animations";
 
 export function HeroBanner() {
   return (
-    <section className="relative flex min-h-screen items-center justify-center overflow-hidden bg-gradient-to-br from-blue-50 via-white to-green-50">
+    <section className="relative flex items-center justify-center overflow-hidden bg-gradient-to-br from-blue-50 via-white to-green-50 py-10 sm:py-16 md:py-20 lg:py-24">
       {/* Background Pattern */}
       <div className="bg-grid-pattern absolute inset-0 opacity-5" />
 
@@ -53,23 +53,16 @@ export function HeroBanner() {
           {/* CTA Buttons */}
           <motion.div
             variants={staggerItem}
-            className="mb-12 flex flex-col items-center justify-center gap-4 sm:flex-row"
+            className="mb-12 flex items-center justify-center gap-4"
           >
-            <Button
-              size="lg"
-              className="transform rounded-full bg-blue-600 px-8 py-6 text-lg font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105 hover:bg-blue-700 hover:shadow-xl"
-            >
+            <Button variant="hero" size="lg">
               <Link href="/lien-he" className="flex items-center gap-2">
                 <Phone className="h-5 w-5" />
                 Liên hệ tư vấn
               </Link>
             </Button>
 
-            <Button
-              variant="outline"
-              size="lg"
-              className="rounded-full border-2 border-gray-300 bg-white/80 px-8 py-6 text-lg font-semibold text-gray-700 backdrop-blur-sm transition-all duration-300 hover:border-blue-600 hover:bg-white hover:text-blue-600"
-            >
+            <Button variant="hero-outline" size="lg">
               <Link href="/du-an" className="flex items-center gap-2">
                 Xem dự án
                 <ArrowRight className="h-5 w-5" />
@@ -102,6 +95,29 @@ export function HeroBanner() {
               <div className="text-sm font-medium text-gray-600">Chuyên gia</div>
             </div>
           </motion.div>
+
+          {/* Scroll Indicator */}
+          <motion.div
+            initial={{ opacity: 0, y: -20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.5, duration: 0.8 }}
+            className="mx-auto pt-10"
+          >
+            <div className="flex flex-col items-center text-gray-400">
+              <span className="mb-2 text-sm font-medium">Cuộn để khám phá</span>
+              <motion.div
+                animate={{ y: [0, 8, 0] }}
+                transition={{ duration: 1.5, repeat: Infinity }}
+                className="flex h-10 w-6 justify-center rounded-full border-2 border-gray-300"
+              >
+                <motion.div
+                  animate={{ y: [0, 12, 0] }}
+                  transition={{ duration: 1.5, repeat: Infinity }}
+                  className="mt-2 h-3 w-1 rounded-full bg-gray-400"
+                />
+              </motion.div>
+            </div>
+          </motion.div>
         </motion.div>
       </div>
 
@@ -118,29 +134,6 @@ export function HeroBanner() {
         className="absolute right-20 top-1/2 h-12 w-12 animate-bounce rounded-full bg-purple-200 opacity-20"
         style={{ animationDelay: "2s", animationDuration: "5s" }}
       />
-
-      {/* Scroll Indicator */}
-      <motion.div
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1.5, duration: 0.8 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 transform"
-      >
-        <div className="flex flex-col items-center text-gray-400">
-          <span className="mb-2 text-sm font-medium">Cuộn để khám phá</span>
-          <motion.div
-            animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 1.5, repeat: Infinity }}
-            className="flex h-10 w-6 justify-center rounded-full border-2 border-gray-300"
-          >
-            <motion.div
-              animate={{ y: [0, 12, 0] }}
-              transition={{ duration: 1.5, repeat: Infinity }}
-              className="mt-2 h-3 w-1 rounded-full bg-gray-400"
-            />
-          </motion.div>
-        </div>
-      </motion.div>
     </section>
   );
 }

@@ -306,8 +306,6 @@ export default function AboutPage() {
           { label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" },
           { label: "Xem các dự án", href: "/du-an", variant: "secondary" },
         ]}
-        gradient="from-blue-600 to-blue-700"
-        background="white"
       />
     </main>
   );

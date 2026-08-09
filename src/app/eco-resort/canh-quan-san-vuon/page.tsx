@@ -1,11 +1,11 @@
 import { Metadata } from "next";
-import Link from "next/link";
 import Image from "next/image";
 import { Leaf, Sun, Droplets, Trees, Users, Recycle } from "lucide-react";
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { landscapeGardenData, ecoResortSEOKeywords } from "@/data/eco-resort";
 import { CTASection } from "@/components/shared";
+import { Breadcrumb } from "@/components/shared/breadcrumb";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Cảnh Quan Sân Vườn - Thiết Kế Eco Resort Bền Vững | Nguyễn Duy",
@@ -28,17 +28,21 @@ export default function LandscapeGardenPage() {
     <main className="min-h-screen">
       {/* Breadcrumb Navigation */}
       <Section padding="sm" background="muted" className="pt-24 sm:pt-28">
-        <nav className="flex items-center space-x-2 text-sm">
-          <Link href="/" className="text-gray-500 hover:text-gray-700">
-            Trang chủ
-          </Link>
-          <span className="text-gray-400">/</span>
-          <Link href="/eco-resort" className="text-gray-500 hover:text-gray-700">
-            Eco Resort
-          </Link>
-          <span className="text-gray-400">/</span>
-          <span className="font-medium text-gray-900">Cảnh Quan Sân Vườn</span>
-        </nav>
+        <Breadcrumb
+          items={[
+            {
+              label: "Trang chủ",
+              href: "/",
+            },
+            {
+              label: "Eco Resort",
+              href: "/eco-resort",
+            },
+            {
+              label: "Cảnh Quan Sân Vườn",
+            },
+          ]}
+        />
       </Section>
 
       {/* Hero Section with Image */}
@@ -326,8 +330,6 @@ export default function LandscapeGardenPage() {
         title="Bắt Đầu Dự Án Cảnh Quan Sân Vườn Của Bạn"
         description="Liên hệ với chúng tôi để nhận tư vấn miễn phí về thiết kế và thi công cảnh quan sân vườn sinh thái"
         buttons={[{ label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" }]}
-        gradient="bg-gradient-to-r from-green-600 to-emerald-600"
-        background="muted"
       />
     </main>
   );

@@ -9,7 +9,12 @@ import { useState, useMemo } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Section } from "@/components/layout/section";
-import { featuredProjects, completedProjects } from "@/data/projects";
+import {
+  featuredProjects,
+  completedProjects,
+  inProgressProjects,
+  designConsultationProjects,
+} from "@/data/projects";
 import { useScrollAnimation } from "@/hooks/use-scroll-animation";
 import { fadeInUp, staggerContainer, staggerItem, scaleIn } from "@/utils/animations";
 
@@ -17,8 +22,17 @@ export function ProjectGallery() {
   const { elementRef, isVisible } = useScrollAnimation({ threshold: 0.2 });
   const [activeCategory, setActiveCategory] = useState("all");
 
-  // Combine all projects for gallery
-  const allProjects = [...featuredProjects, ...completedProjects];
+  // Combine all projects for gallery - avoid duplicates and circular references
+  const uniqueProjects = new Map();
+  [
+    ...featuredProjects,
+    ...completedProjects,
+    ...inProgressProjects,
+    ...designConsultationProjects,
+  ].forEach((project) => {
+    uniqueProjects.set(project.id, project);
+  });
+  const allProjects = Array.from(uniqueProjects.values());
 
   // Calculate category counts with useMemo
   const categories = useMemo(
@@ -39,6 +53,11 @@ export function ProjectGallery() {
         label: "Eco Resort",
         count: allProjects.filter((p) => p.category === "eco-resort").length,
       },
+      {
+        id: "mountain-lake",
+        label: "Hồ và Núi",
+        count: allProjects.filter((p) => p.category === "mountain-lake").length,
+      },
     ],
     [allProjects]
   );
@@ -49,8 +68,9 @@ export function ProjectGallery() {
       ? allProjects
       : allProjects.filter((project) => project.category === activeCategory);
 
-  // Create gallery items from project images
+  // Create gallery items from project images - only include projects with images
   const galleryItems = filteredProjects
+    .filter((project) => project.images && project.images.length > 0) // Only include projects with images
     .flatMap((project) => [
       {
         id: `${project.id}-cover`,
@@ -60,7 +80,7 @@ export function ProjectGallery() {
         projectId: project.id,
         type: "cover",
       },
-      ...project.images.map((image, index) => ({
+      ...project.images.map((image: string, index: number) => ({
         id: `${project.id}-${index}`,
         image,
         title: `${project.title} - Hình ${index + 1}`,
@@ -71,8 +91,18 @@ export function ProjectGallery() {
     ])
     .slice(0, 12); // Limit to 12 items for performance
 
+  // Debug logging - remove in production
+  console.log("Gallery Debug Info:", {
+    allProjects: allProjects.length,
+    filteredProjects: filteredProjects.length,
+    filteredProjectsWithImages: filteredProjects.filter((p) => p.images && p.images.length > 0)
+      .length,
+    galleryItems: galleryItems.length,
+    firstFewItems: galleryItems.slice(0, 3),
+  });
+
   return (
-    <Section ref={elementRef} padding="xl" background="muted">
+    <Section ref={elementRef} padding="xl" background="white">
       <motion.div
         variants={staggerContainer}
         initial="hidden"
@@ -145,17 +175,18 @@ export function ProjectGallery() {
             <motion.div
               key={`gallery-${index}`}
               variants={staggerItem}
-              layout
-              className="aspect-square group relative overflow-hidden rounded-2xl bg-gray-100 shadow-lg transition-all duration-300 hover:shadow-2xl"
+              className="group relative overflow-hidden rounded-2xl bg-gray-100 shadow-lg transition-all duration-300 hover:shadow-2xl"
             >
-              {/* Image */}
-              <Image
-                src={item.image}
-                alt={item.title}
-                fill
-                className="object-cover transition-transform duration-500 group-hover:scale-110"
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-              />
+              <div className="relative h-[200px] w-full overflow-hidden">
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  width={600}
+                  height={600}
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                />
+              </div>
 
               {/* Overlay */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
@@ -171,7 +202,9 @@ export function ProjectGallery() {
                         ? "Công viên nước"
                         : item.category === "eco-resort"
                           ? "Eco Resort"
-                          : item.category}
+                          : item.category === "mountain-lake"
+                            ? "Hồ và Núi"
+                            : item.category}
                   </Badge>
                 </div>
 
@@ -181,15 +214,15 @@ export function ProjectGallery() {
                     {item.title}
                   </h4>
 
-                  <Button
-                    size="sm"
-                    className="w-full rounded-full bg-white/90 text-gray-900 hover:bg-white"
-                  >
-                    <Link href={`/du-an/${item.projectId}`}>
+                  <Link href={`/du-an/${item.projectId}`}>
+                    <Button
+                      size="sm"
+                      className="w-full rounded-full bg-white/90 text-gray-900 hover:bg-white"
+                    >
                       <ImageIcon className="mr-2 h-4 w-4" />
                       Xem dự án
-                    </Link>
-                  </Button>
+                    </Button>
+                  </Link>
                 </div>
               </div>
 

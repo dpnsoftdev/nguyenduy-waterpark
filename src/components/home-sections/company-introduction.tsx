@@ -119,17 +119,10 @@ export function CompanyIntroduction() {
 
           {/* CTA */}
           <motion.div variants={fadeInUp} className="flex flex-col gap-4 sm:flex-row">
-            <Button
-              size="lg"
-              className="rounded-full bg-blue-600 px-8 py-6 text-lg font-semibold text-white hover:bg-blue-700"
-            >
+            <Button size="lg">
               <Link href="/gioi-thieu">Tìm hiểu thêm</Link>
             </Button>
-            <Button
-              variant="outline"
-              size="lg"
-              className="rounded-full border-2 border-gray-300 px-8 py-6 text-lg font-semibold text-gray-700 hover:border-blue-600 hover:text-blue-600"
-            >
+            <Button variant="hero-outline" size="lg">
               <Link href="/ho-so-nang-luc">Xem hồ sơ năng lực</Link>
             </Button>
           </motion.div>
@@ -173,7 +166,7 @@ export function CompanyIntroduction() {
           </div>
 
           {/* Floating Stats Card */}
-          <div className="absolute -bottom-6 -left-6 rounded-2xl border border-gray-100 bg-white p-6 shadow-2xl">
+          <div className="absolute -left-6 -top-6 rounded-2xl border border-gray-100 bg-white p-4 shadow-2xl">
             <div className="text-center">
               <div className="mb-1 text-3xl font-bold text-blue-600">15+</div>
               <div className="text-sm font-medium text-gray-600">Năm kinh nghiệm</div>

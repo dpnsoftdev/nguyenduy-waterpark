@@ -308,8 +308,6 @@ export default function EcoResortPage() {
           { label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" },
           { label: "Xem dự án đã thực hiện", href: "/du-an", variant: "secondary" },
         ]}
-        gradient="from-green-600 to-emerald-600"
-        background="white"
       />
     </main>
   );

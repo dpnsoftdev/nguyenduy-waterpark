@@ -108,15 +108,7 @@ export function MobileNavigation({ isOpen, onClose, items }: MobileNavigationPro
                           expandedItems.has(item.href) && "bg-blue-50/60 text-blue-700"
                         )}
                       >
-                        <span className="flex items-center gap-2 space-x-3">
-                          <div
-                            className={cn(
-                              "h-2 w-2 rounded-full transition-all duration-200",
-                              expandedItems.has(item.href) ? "scale-125 bg-blue-500" : "bg-gray-400"
-                            )}
-                          />
-                          {item.label}
-                        </span>
+                        <span className="flex items-center gap-2 space-x-3">{item.label}</span>
                         <ChevronDown
                           className={cn(
                             "h-4 w-4 text-gray-500 transition-all duration-300",

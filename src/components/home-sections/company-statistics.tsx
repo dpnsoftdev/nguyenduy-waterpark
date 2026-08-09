@@ -203,19 +203,11 @@ export function CompanyStatistics() {
                 </div>
 
                 <div className="flex flex-col gap-4 sm:flex-row">
-                  <Button
-                    size="lg"
-                    variant="secondary"
-                    className="rounded-full bg-white px-8 py-6 text-lg font-semibold text-blue-600 hover:bg-gray-50"
-                  >
+                  <Button size="lg" variant="hero-dark">
                     <Link href="/gioi-thieu">Hồ sơ năng lực</Link>
                   </Button>
 
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    className="rounded-full border-2 border-white/30 px-8 py-6 text-lg font-semibold text-white hover:bg-white/10"
-                  >
+                  <Button size="lg" variant="outline-dark">
                     <Link href="/gioi-thieu">Lịch sử hình thành</Link>
                   </Button>
                 </div>

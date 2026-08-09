@@ -173,9 +173,9 @@ export function ContactCTA() {
         {/* CTA Section */}
         <motion.div variants={fadeInUp} className="mt-16 text-center">
           <CTASection
+            padding="none"
             title="Bắt đầu dự án ngay hôm nay!"
-            description="Điền thông tin liên hệ bên dưới hoặc gọi trực tiếp để được tư vấn miễn phí và nhận
-                báo giá chi tiết trong 24 giờ."
+            description="Điền thông tin liên hệ bên dưới hoặc gọi trực tiếp để được tư vấn miễn phí từ đội ngũ chuyên gia. Chúng tôi cam kết phản hồi trong 30 phút và cung cấp báo giá chi tiết, lịch khảo sát dự án trong vòng 24 giờ."
             buttons={[
               {
                 label: "Điền form liên hệ",
@@ -184,7 +184,6 @@ export function ContactCTA() {
                 icon: <MessageCircle className="h-5 w-5" />,
               },
             ]}
-            gradient="from-emerald-600 to-blue-600"
           />
         </motion.div>
       </motion.div>

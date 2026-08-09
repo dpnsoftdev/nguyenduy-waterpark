@@ -250,7 +250,6 @@ export function ContactForm() {
                         Nội dung
                       </Label>
                       <div className="relative">
-                        <MessageSquare className="absolute left-3 top-4 h-5 w-5 text-gray-400" />
                         <Textarea
                           id="message"
                           name="message"
@@ -258,7 +257,7 @@ export function ContactForm() {
                           value={formData.message}
                           onChange={handleInputChange}
                           rows={4}
-                          className="resize-none rounded-xl border-2 border-gray-200 pl-11 focus:border-teal-500"
+                          className="resize-none rounded-xl border-2 border-gray-200 focus:border-teal-500"
                         />
                       </div>
                     </motion.div>
@@ -287,7 +286,7 @@ export function ContactForm() {
 
                     {/* Privacy Note */}
                     <motion.p variants={staggerItem} className="text-center text-xs text-gray-500">
-                      Thông tin của bạn sẽ được bảo mật tuyệt đối và chỉ dùng để tư vấn dự án.
+                      Thông tin của bạn sẽ được bảo mật tuyệt đối.
                     </motion.p>
                   </motion.form>
                 ) : (

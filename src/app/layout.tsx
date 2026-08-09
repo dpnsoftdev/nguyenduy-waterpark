@@ -4,8 +4,7 @@ import "./globals.css";
 import { companyInfo } from "@/data/company";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { FloatingContactButtons } from "@/components/layout/floating-contact-buttons";
-import { BackToTop } from "@/components/layout/back-to-top";
+import { FloatingGroupButtons } from "@/components/layout/floating-contact-buttons";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -83,8 +82,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
 
         {/* Floating Elements */}
-        <FloatingContactButtons />
-        <BackToTop />
+        <FloatingGroupButtons />
       </body>
     </html>
   );

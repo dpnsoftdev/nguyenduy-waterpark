@@ -138,7 +138,7 @@ export function BusinessAreas() {
 
                     <Button
                       size="lg"
-                      className={`bg-gradient-to-r ${colors.gradient} rounded-full px-6 py-4 text-base font-semibold text-white hover:opacity-90 sm:w-auto sm:px-8 sm:py-6 sm:text-lg`}
+                      className={`bg-gradient-to-r ${colors.gradient} border-[0px] outline-none`}
                     >
                       <Link href={`/${category.id}`} className="flex items-center gap-2">
                         <span className="text-sm sm:text-base">Khám phá {category.title}</span>
@@ -222,6 +222,8 @@ export function BusinessAreas() {
         {/* CTA Section */}
         <motion.div variants={fadeInUp} className="text-center">
           <CTASection
+            gradientType="cream"
+            padding="none"
             title="Không biết chọn dịch vụ phù hợp?"
             description="Liên hệ với chúng tôi để được tư vấn miễn phí về giải pháp tối ưu cho dự án của bạn."
             buttons={[
@@ -234,7 +236,6 @@ export function BusinessAreas() {
               },
               { label: "Xem tất cả dịch vụ", href: "/dich-vu", variant: "secondary" },
             ]}
-            gradient="from-gray-900 to-gray-800"
           />
         </motion.div>
       </motion.div>

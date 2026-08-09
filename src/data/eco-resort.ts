@@ -40,7 +40,7 @@ export const landscapeGardenData: EcoResortCategory = {
   slug: "canh-quan-san-vuon",
   shortDescription:
     "Thiết kế và thi công cảnh quan sân vườn hài hòa với tự nhiên, tạo không gian nghỉ dưỡng xanh bền vững",
-  heroImage: "/images/services/landscape.jpg",
+  heroImage: "/images/services/eco-resort/canh-quan-san-vuon/hero.jpg",
   description:
     "Chúng tôi chuyên thiết kế và thi công cảnh quan sân vườn cho các khu nghỉ dưỡng sinh thái, " +
     "sử dụng vật liệu tự nhiên và cây bản địa để tạo nên không gian hài hòa với môi trường xung quanh. " +
@@ -176,7 +176,14 @@ export const landscapeGardenData: EcoResortCategory = {
   ],
   gallery: {
     title: "Thư Viện Cảnh Quan Sân Vườn",
-    images: ["/images/services/landscape.jpg", "/images/services/eco-resort-hero.jpg"],
+    images: [
+      "/images/services/eco-resort/canh-quan-san-vuon/gallery-01.jpg",
+      "/images/services/eco-resort/canh-quan-san-vuon/gallery-02.jpg",
+      "/images/services/eco-resort/canh-quan-san-vuon/gallery-03.jpg",
+      "/images/services/eco-resort/canh-quan-san-vuon/gallery-04.jpg",
+      "/images/services/eco-resort/canh-quan-san-vuon/gallery-05.jpg",
+      "/images/services/eco-resort/canh-quan-san-vuon/gallery-06.jpg",
+    ],
   },
 };
 
@@ -187,7 +194,7 @@ export const greenParkData: EcoResortCategory = {
   slug: "cong-vien-cay-xanh",
   shortDescription:
     "Xây dựng công viên xanh đô thị, rừng thành phố, tạo hạ tầng sinh thái phục vụ cộng đồng và môi trường",
-  heroImage: "/images/services/landscape.jpg",
+  heroImage: "/images/services/eco-resort/cong-vien-cay-xanh/hero.jpg",
   description:
     "Công viên cây xanh đô thị đóng vai trò quan trọng trong việc nâng cao khả năng phục hồi du lịch đô thị, " +
     "cung cấp không gian giải trí, sinh thái, và quản lý khẩn cấp. Chúng tôi thiết kế các công viên rừng đô thị " +
@@ -322,7 +329,14 @@ export const greenParkData: EcoResortCategory = {
   ],
   gallery: {
     title: "Thư Viện Công Viên Xanh",
-    images: ["/images/services/landscape.jpg"],
+    images: [
+      "/images/services/eco-resort/cong-vien-cay-xanh/gallery-01.jpg",
+      "/images/services/eco-resort/cong-vien-cay-xanh/gallery-02.jpg",
+      "/images/services/eco-resort/cong-vien-cay-xanh/gallery-03.jpg",
+      "/images/services/eco-resort/cong-vien-cay-xanh/gallery-04.jpg",
+      "/images/services/eco-resort/cong-vien-cay-xanh/gallery-05.jpg",
+      "/images/services/eco-resort/cong-vien-cay-xanh/gallery-06.jpg",
+    ],
   },
 };
 
@@ -333,7 +347,7 @@ export const ecoTourismData: EcoResortCategory = {
   slug: "khu-du-lich-sinh-thai",
   shortDescription:
     "Phát triển khu du lịch sinh thái bền vững, kết hợp bảo tồn đa dạng sinh học và phát triển kinh tế cộng đồng",
-  heroImage: "/images/services/eco-resort-hero.jpg",
+  heroImage: "/images/services/eco-resort/khu-du-lich-sinh-thai/hero.jpg",
   description:
     "Du lịch sinh thái ra đời từ những năm 1980, vào buổi bình minh của phát triển bền vững, như một cách để " +
     "chuyển doanh thu du lịch thành bảo tồn và phát triển. Du lịch tái tạo tìm cách nâng cao vốn tự nhiên, " +
@@ -472,7 +486,14 @@ export const ecoTourismData: EcoResortCategory = {
   ],
   gallery: {
     title: "Thư Viện Khu Du Lịch Sinh Thái",
-    images: ["/images/services/eco-resort-hero.jpg", "/images/services/mountain-lake-hero.jpg"],
+    images: [
+      "/images/services/eco-resort/khu-du-lich-sinh-thai/gallery-01.jpg",
+      "/images/services/eco-resort/khu-du-lich-sinh-thai/gallery-02.jpg",
+      "/images/services/eco-resort/khu-du-lich-sinh-thai/gallery-03.jpg",
+      "/images/services/eco-resort/khu-du-lich-sinh-thai/gallery-04.jpg",
+      "/images/services/eco-resort/khu-du-lich-sinh-thai/gallery-05.jpg",
+      "/images/services/eco-resort/khu-du-lich-sinh-thai/gallery-06.jpg",
+    ],
   },
 };
 

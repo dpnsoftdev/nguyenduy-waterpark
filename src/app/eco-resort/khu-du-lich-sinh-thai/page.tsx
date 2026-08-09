@@ -1,5 +1,4 @@
 import { Metadata } from "next";
-import Link from "next/link";
 import Image from "next/image";
 import {
   MapPin,
@@ -14,6 +13,7 @@ import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { ecoTourismData, ecoResortSEOKeywords } from "@/data/eco-resort";
 import { CTASection } from "@/components/shared";
+import { Breadcrumb } from "@/components/shared/breadcrumb";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Khu Du Lịch Sinh Thái - Phát Triển Du Lịch Bền Vững & Bảo Tồn | Nguyễn Duy",
@@ -36,17 +36,21 @@ export default function EcoTourismPage() {
     <main className="min-h-screen">
       {/* Breadcrumb Navigation */}
       <Section padding="sm" background="muted" className="pt-24 sm:pt-28">
-        <nav className="flex items-center space-x-2 text-sm">
-          <Link href="/" className="text-gray-500 hover:text-gray-700">
-            Trang chủ
-          </Link>
-          <span className="text-gray-400">/</span>
-          <Link href="/eco-resort" className="text-gray-500 hover:text-gray-700">
-            Eco Resort
-          </Link>
-          <span className="text-gray-400">/</span>
-          <span className="font-medium text-gray-900">Khu Du Lịch Sinh Thái</span>
-        </nav>
+        <Breadcrumb
+          items={[
+            {
+              label: "Trang chủ",
+              href: "/",
+            },
+            {
+              label: "Eco Resort",
+              href: "/eco-resort",
+            },
+            {
+              label: "Khu Du Lịch Sinh Thái",
+            },
+          ]}
+        />
       </Section>
 
       {/* Hero Section with Image */}
@@ -128,7 +132,8 @@ export default function EcoTourismPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Nguyên Tắc Du Lịch Sinh Thái Tái Tạo
+                Nguyên Tắc Du Lịch <br />
+                Sinh Thái Tái Tạo
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -172,7 +177,7 @@ export default function EcoTourismPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Quy Trình Phát Triển Du Lịch Sinh Thái
+                Quy Trình Phát Triển Du Lịch <br /> Sinh Thái
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -305,7 +310,8 @@ export default function EcoTourismPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Mô Hình Du Lịch Sinh Thái Cộng Đồng
+                Mô Hình Du Lịch Sinh Thái <br />
+                Cộng Đồng
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
@@ -395,8 +401,6 @@ export default function EcoTourismPage() {
         title="Phát Triển Khu Du Lịch Sinh Thái Bền Vững"
         description="Liên hệ với chúng tôi để nhận tư vấn miễn phí về phát triển khu du lịch sinh thái kết hợp bảo tồn và phát triển cộng đồng"
         buttons={[{ label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" }]}
-        gradient="from-teal-600 to-cyan-600"
-        background="white"
       />
     </main>
   );

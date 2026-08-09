@@ -1,21 +1,10 @@
 import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  ArrowRight,
-  Zap,
-  Shield,
-  Gauge,
-  Users,
-  CheckCircle,
-  TrendingUp,
-  Clock,
-  Ruler,
-} from "lucide-react";
+import { ArrowRight, Zap, Shield, Gauge, Users, CheckCircle } from "lucide-react";
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
-import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Máng Trượt Đa Làn - Thiết Kế & Thi Công Chuyên Nghiệp | Nguyễn Duy",
@@ -51,7 +40,7 @@ const slideTypes = [
     name: "Tube Slides",
     title: "Máng Trượt Phao Đơn/Đôi",
     description: "Trượt bằng phao cao su với các đoạn cong thú vị và an toàn",
-    image: "/images/services/waterpark-hero.jpg",
+    image: "/images/services/cong-vien-nuoc/mang-truot-da-lan/gallery-01.jpg",
     features: [
       "Phao đơn hoặc đôi",
       "Đường kính ống 2.5-3m",
@@ -126,20 +115,20 @@ export default function WaterSlidesPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/waterpark.jpg"
+              src="/images/services/cong-vien-nuoc/mang-truot-da-lan/hero.jpg"
               alt="Máng trượt nước đa làn"
               fill
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-orange-900/90 via-red-800/80 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-orange-900/50 via-red-800/60 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               <nav className="text-sm text-orange-200">
                 <Link href="/cong-vien-nuoc" className="hover:text-white">
@@ -181,9 +170,7 @@ export default function WaterSlidesPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Đa Dạng Kiểu
-                <br />
-                <span className="text-orange-600">Máng Trượt</span>
+                Đa Dạng Kiểu <span className="text-orange-600">Máng Trượt</span>
               </h2>
             </div>
           </div>
@@ -245,9 +232,7 @@ export default function WaterSlidesPage() {
                 Thông số kỹ thuật
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Chi Tiết Kỹ Thuật
-                <br />
-                <span className="text-green-600">Máng Trượt</span>
+                Chi Tiết Kỹ Thuật <span className="text-green-600">Máng Trượt</span>
               </h2>
             </div>
           </div>
@@ -286,9 +271,7 @@ export default function WaterSlidesPage() {
                 Tính năng an toàn
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                An Toàn
-                <br />
-                <span className="text-red-600">Tuyệt Đối</span>
+                An Toàn <span className="text-red-600">Tuyệt Đối</span>
               </h2>
             </div>
           </div>
@@ -344,7 +327,7 @@ export default function WaterSlidesPage() {
         </div>
       </Section>
       {/* Navigation to other services */}
-      <Section padding="xl" background="muted">
+      {/* <Section padding="xl" background="muted">
         <div className="space-y-8">
           <h2 className="text-center text-3xl font-bold text-gray-900">Các Dịch Vụ Khác</h2>
           <div className="grid gap-6 md:grid-cols-3">
@@ -377,7 +360,7 @@ export default function WaterSlidesPage() {
             </Link>
           </div>
         </div>
-      </Section>
+      </Section> */}
 
       {/* CTA Section */}
       <CTASection
@@ -397,7 +380,7 @@ export default function WaterSlidesPage() {
             variant: "secondary",
           },
         ]}
-        gradient="from-orange-600 to-red-700"
+        gradientType="sunrise"
       />
     </main>
   );

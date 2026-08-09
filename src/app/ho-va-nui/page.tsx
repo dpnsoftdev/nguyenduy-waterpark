@@ -182,12 +182,12 @@ export default function MountainLakePage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           {/* Background Image */}
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/mountain-lake-hero.jpg"
+              src="/images/services/ho-va-nui/hero.jpg"
               alt="Núi nhân tạo và hồ sinh thái"
               fill
               className="object-cover"
@@ -196,7 +196,7 @@ export default function MountainLakePage() {
             <div className="absolute inset-0 bg-gradient-to-r from-green-900/80 via-emerald-800/70 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               <div className="inline-flex items-center rounded-full bg-white/10 px-6 py-3 text-sm font-semibold backdrop-blur-sm">
                 <Mountain className="mr-2 h-5 w-5" />
@@ -537,7 +537,7 @@ export default function MountainLakePage() {
             variant: "secondary",
           },
         ]}
-        gradient="from-emerald-600 to-green-700"
+        gradientType="rose"
       />
     </main>
   );

@@ -346,8 +346,7 @@ export default function HistoryPage() {
           { label: "Xem hồ sơ năng lực", href: "/ho-so-nang-luc", variant: "primary" },
           { label: "Liên hệ ngay", href: "/lien-he", variant: "secondary" },
         ]}
-        gradient="from-blue-600 to-blue-700"
-        background="muted"
+        gradientType="sky"
       />
     </main>
   );

@@ -1,11 +1,10 @@
 import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Waves, Shield, Gauge, Users, CheckCircle, Info, TrendingUp, Clock } from "lucide-react";
+import { ArrowRight, Waves, Shield, Gauge, Users, CheckCircle, Info, Clock } from "lucide-react";
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
-import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Hồ Tạo Sóng - Thiết Kế & Thi Công Công Nghệ Hiện Đại | Nguyễn Duy",
@@ -67,10 +66,10 @@ const waveTechnologies = [
       "Sóng tự nhiên, mịn màng",
       "Điều khiển chính xác độ cao sóng",
       "Tiết kiệm năng lượng",
-      "Bảo trì đơn giản"
+      "Bảo trì đơn giản",
     ],
     suitable: "Hồ tạo sóng lớn, công viên nước cao cấp",
-    image: "/images/services/waterpark-hero.jpg"
+    image: "/images/services/cong-vien-nuoc/ho-tao-song/gallery-01.jpg",
   },
   {
     name: "Paddle System",
@@ -78,12 +77,12 @@ const waveTechnologies = [
     description: "Sử dụng mái chèo cơ học để tạo sóng, phù hợp với nhiều quy mô khác nhau",
     advantages: [
       "Linh hoạt về kích thước",
-      "Chi phí đầu tư hợp lý", 
+      "Chi phí đầu tư hợp lý",
       "Độ tin cậy cao",
-      "Dễ dàng nâng cấp"
+      "Dễ dàng nâng cấp",
     ],
     suitable: "Hồ tạo sóng vừa và nhỏ, resort",
-    image: "/images/services/waterpark.jpg"
+    image: "/images/services/cong-vien-nuoc/ho-tao-song/gallery-02.jpg",
   },
 ];
 
@@ -118,13 +117,13 @@ const constructionSteps = [
     timeframe: "3-4 tuần",
     activities: [
       "Khảo sát địa chất chi tiết",
-      "Thiết kế mặt bằng tổng thể", 
+      "Thiết kế mặt bằng tổng thể",
       "Tính toán thủy lực",
-      "Lựa chọn công nghệ phù hợp"
-    ]
+      "Lựa chọn công nghệ phù hợp",
+    ],
   },
   {
-    step: 2, 
+    step: 2,
     title: "Đào móng & Kết cấu",
     description: "Đào móng theo thiết kế và thi công kết cấu bê tông chống thấm",
     timeframe: "4-6 tuần",
@@ -132,20 +131,20 @@ const constructionSteps = [
       "Đào móng theo thiết kế",
       "Thi công cốt thép",
       "Đổ bê tông chống thấm",
-      "Xử lý bề mặt chống trượt"
-    ]
+      "Xử lý bề mặt chống trượt",
+    ],
   },
   {
     step: 3,
     title: "Lắp đặt hệ thống",
     description: "Lắp đặt máy tạo sóng, hệ thống lọc nước và điều khiển",
-    timeframe: "3-4 tuần", 
+    timeframe: "3-4 tuần",
     activities: [
       "Lắp đặt máy tạo sóng",
       "Hệ thống lọc nước",
       "Thiết bị điều khiển tự động",
-      "Hệ thống an toàn"
-    ]
+      "Hệ thống an toàn",
+    ],
   },
   {
     step: 4,
@@ -156,9 +155,9 @@ const constructionSteps = [
       "Hoàn thiện cảnh quan",
       "Kiểm tra toàn hệ thống",
       "Đào tạo vận hành",
-      "Bàn giao và bảo hành"
-    ]
-  }
+      "Bàn giao và bảo hành",
+    ],
+  },
 ];
 
 const maintenanceSchedule = [
@@ -168,17 +167,17 @@ const maintenanceSchedule = [
       "Kiểm tra chất lượng nước",
       "Vệ sinh bề mặt hồ",
       "Kiểm tra hoạt động máy móc",
-      "Ghi chép vận hành"
-    ]
+      "Ghi chép vận hành",
+    ],
   },
   {
-    frequency: "Hàng tuần", 
+    frequency: "Hàng tuần",
     tasks: [
       "Vệ sinh hệ thống lọc",
       "Kiểm tra độ pH và chlorine",
       "Bảo trì thiết bị tạo sóng",
-      "Kiểm tra hệ thống an toàn"
-    ]
+      "Kiểm tra hệ thống an toàn",
+    ],
   },
   {
     frequency: "Hàng tháng",
@@ -186,33 +185,35 @@ const maintenanceSchedule = [
       "Thay thế vật liệu lọc",
       "Kiểm tra tổng thể hệ thống",
       "Bảo dưỡng máy móc",
-      "Đánh giá hiệu suất"
-    ]
-  }
+      "Đánh giá hiệu suất",
+    ],
+  },
 ];
 
 export default function WavePoolPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/waterpark-hero.jpg"
+              src="/images/services/cong-vien-nuoc/ho-tao-song/hero.jpg"
               alt="Hồ tạo sóng hiện đại"
               fill
               className="object-cover"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-blue-900/90 via-blue-800/80 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-r from-blue-400/90 via-blue-800/80 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               {/* Breadcrumb */}
               <nav className="text-sm text-blue-200">
-                <Link href="/cong-vien-nuoc" className="hover:text-white">Công viên nước</Link>
+                <Link href="/cong-vien-nuoc" className="hover:text-white">
+                  Công viên nước
+                </Link>
                 <span className="mx-2">›</span>
                 <span>Hồ tạo sóng</span>
               </nav>
@@ -231,7 +232,8 @@ export default function WavePoolPage() {
               </h1>
 
               <p className="mx-auto max-w-3xl text-lg leading-relaxed text-blue-100 sm:text-xl">
-                Trải nghiệm cảm giác như ở bãi biển thực sự với sóng cao đến 2.5m, được tạo ra bởi công nghệ hiện đại và an toàn tuyệt đối.
+                Trải nghiệm cảm giác như ở bãi biển thực sự với sóng cao đến 2.5m, được tạo ra bởi
+                công nghệ hiện đại và an toàn tuyệt đối.
               </p>
             </div>
           </div>
@@ -254,7 +256,8 @@ export default function WavePoolPage() {
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
-                Chúng tôi sử dụng hai công nghệ tạo sóng hàng đầu thế giới, phù hợp với từng quy mô và nhu cầu
+                Chúng tôi sử dụng hai công nghệ tạo sóng hàng đầu thế giới, phù hợp với từng quy mô
+                và nhu cầu
               </p>
             </div>
           </div>
@@ -264,7 +267,7 @@ export default function WavePoolPage() {
               <div
                 key={tech.name}
                 className={`flex flex-col gap-12 lg:flex-row ${
-                  index % 2 === 1 ? 'lg:flex-row-reverse' : ''
+                  index % 2 === 1 ? "lg:flex-row-reverse" : ""
                 }`}
               >
                 <div className="lg:w-1/2">
@@ -374,7 +377,8 @@ export default function WavePoolPage() {
               </h2>
 
               <p className="text-lg leading-relaxed text-gray-600">
-                An toàn là ưu tiên hàng đầu với hệ thống bảo vệ đa lớp tuân thủ các tiêu chuẩn quốc tế
+                An toàn là ưu tiên hàng đầu với hệ thống bảo vệ đa lớp tuân thủ các tiêu chuẩn quốc
+                tế
               </p>
             </div>
           </div>
@@ -419,13 +423,13 @@ export default function WavePoolPage() {
             {constructionSteps.map((step, index) => (
               <div
                 key={index}
-                className="overflow-hidden rounded-2xl bg-white shadow-lg border border-gray-100"
+                className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-lg"
               >
                 <div className="flex flex-col lg:flex-row">
                   <div className="bg-gradient-to-br from-orange-600 to-orange-700 p-8 text-white lg:w-1/3">
                     <div className="space-y-4">
                       <div className="flex items-center space-x-3">
-                        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white text-orange-600 font-bold">
+                        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-white font-bold text-orange-600">
                           {step.step}
                         </div>
                         <div className="text-sm font-semibold opacity-90">Bước {step.step}</div>
@@ -440,7 +444,9 @@ export default function WavePoolPage() {
                   </div>
 
                   <div className="p-8 lg:w-2/3">
-                    <h4 className="mb-4 text-lg font-semibold text-gray-900">Hoạt động chi tiết:</h4>
+                    <h4 className="mb-4 text-lg font-semibold text-gray-900">
+                      Hoạt động chi tiết:
+                    </h4>
                     <div className="grid gap-3 md:grid-cols-2">
                       {step.activities.map((activity, idx) => (
                         <div key={idx} className="flex items-center space-x-3">
@@ -485,15 +491,15 @@ export default function WavePoolPage() {
                 className="rounded-2xl bg-white p-8 shadow-lg transition-all duration-300 hover:shadow-xl"
               >
                 <div className="mb-6">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2">{schedule.frequency}</h3>
-                  <div className="h-1 w-16 bg-purple-600 rounded"></div>
+                  <h3 className="mb-2 text-xl font-bold text-gray-900">{schedule.frequency}</h3>
+                  <div className="h-1 w-16 rounded bg-purple-600"></div>
                 </div>
-                
+
                 <div className="space-y-3">
                   {schedule.tasks.map((task, idx) => (
                     <div key={idx} className="flex items-start space-x-3">
-                      <CheckCircle className="h-4 w-4 flex-shrink-0 text-purple-600 mt-0.5" />
-                      <span className="text-gray-700 text-sm">{task}</span>
+                      <CheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-purple-600" />
+                      <span className="text-sm text-gray-700">{task}</span>
                     </div>
                   ))}
                 </div>
@@ -504,29 +510,35 @@ export default function WavePoolPage() {
       </Section>
 
       {/* Navigation to other services */}
-      <Section padding="xl" background="white">
+      {/* <Section padding="xl" background="white">
         <div className="space-y-8">
           <h2 className="text-center text-3xl font-bold text-gray-900">Các Dịch Vụ Khác</h2>
-          
+
           <div className="grid gap-6 md:grid-cols-3">
-            <Link href="/cong-vien-nuoc/mang-truot-da-lan" 
-                  className="group rounded-2xl bg-gradient-to-br from-blue-50 to-blue-100 p-6 transition-all hover:shadow-lg">
+            <Link
+              href="/cong-vien-nuoc/mang-truot-da-lan"
+              className="group rounded-2xl bg-gradient-to-br from-blue-50 to-blue-100 p-6 transition-all hover:shadow-lg"
+            >
               <h3 className="mb-2 text-lg font-bold text-gray-900 group-hover:text-blue-600">
                 Máng Trượt Đa Làn
               </h3>
               <p className="text-sm text-gray-600">Trải nghiệm tốc độ và cảm giác mạnh</p>
             </Link>
-            
-            <Link href="/cong-vien-nuoc/nha-lien-hoan"
-                  className="group rounded-2xl bg-gradient-to-br from-green-50 to-green-100 p-6 transition-all hover:shadow-lg">
+
+            <Link
+              href="/cong-vien-nuoc/nha-lien-hoan"
+              className="group rounded-2xl bg-gradient-to-br from-green-50 to-green-100 p-6 transition-all hover:shadow-lg"
+            >
               <h3 className="mb-2 text-lg font-bold text-gray-900 group-hover:text-green-600">
                 Nhà Liên Hoàn
               </h3>
               <p className="text-sm text-gray-600">Khu vui chơi an toàn cho trẻ em</p>
             </Link>
-            
-            <Link href="/cong-vien-nuoc/song-luoi"
-                  className="group rounded-2xl bg-gradient-to-br from-purple-50 to-purple-100 p-6 transition-all hover:shadow-lg">
+
+            <Link
+              href="/cong-vien-nuoc/song-luoi"
+              className="group rounded-2xl bg-gradient-to-br from-purple-50 to-purple-100 p-6 transition-all hover:shadow-lg"
+            >
               <h3 className="mb-2 text-lg font-bold text-gray-900 group-hover:text-purple-600">
                 Sông Lười
               </h3>
@@ -534,27 +546,26 @@ export default function WavePoolPage() {
             </Link>
           </div>
         </div>
-      </Section>
+      </Section> */}
 
       {/* CTA Section */}
       <CTASection
         title="Bạn muốn có hồ tạo sóng riêng?"
         description="Liên hệ ngay để được tư vấn thiết kế hồ tạo sóng phù hợp với không gian và ngân sách của bạn."
         buttons={[
-          { 
-            label: "Tư vấn miễn phí", 
-            href: "/lien-he", 
+          {
+            label: "Tư vấn miễn phí",
+            href: "/lien-he",
             variant: "primary",
             icon: <ArrowRight className="h-4 w-4" />,
-            iconDirection: "right"
+            iconDirection: "right",
           },
-          { 
-            label: "Xem dự án mẫu", 
-            href: "/du-an", 
-            variant: "secondary"
+          {
+            label: "Xem dự án mẫu",
+            href: "/du-an",
+            variant: "secondary",
           },
         ]}
-        gradient="from-blue-600 to-cyan-700"
       />
     </main>
   );

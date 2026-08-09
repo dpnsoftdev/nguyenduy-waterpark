@@ -15,7 +15,6 @@ import {
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
-import { Button } from "@/components/ui/button";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Sông Lười - Dòng Sông Thư Giãn Nhân Tạo Độc Đáo | Nguyễn Duy",
@@ -174,11 +173,11 @@ export default function LazyRiverPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/landscape.jpg"
+              src="/images/services/cong-vien-nuoc/song-luoi/hero.jpg"
               alt="Sông lười thư giãn"
               fill
               className="object-cover"
@@ -187,7 +186,7 @@ export default function LazyRiverPage() {
             <div className="absolute inset-0 bg-gradient-to-r from-teal-900/90 via-cyan-800/80 to-transparent" />
           </div>
 
-          <div className="relative z-10 mx-auto max-w-4xl text-center text-white">
+          <div className="relative z-10 mx-auto max-w-4xl px-8 py-16 text-center text-white">
             <div className="space-y-6">
               <nav className="text-sm text-teal-200">
                 <Link href="/cong-vien-nuoc" className="hover:text-white">
@@ -229,9 +228,7 @@ export default function LazyRiverPage() {
               </div>
 
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Trải Nghiệm
-                <br />
-                <span className="text-teal-600">Sông Lười</span>
+                Trải Nghiệm <span className="text-teal-600">Sông Lười</span>
               </h2>
             </div>
           </div>
@@ -274,9 +271,7 @@ export default function LazyRiverPage() {
                 Hành trình khám phá
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Bốn Khu Vực
-                <br />
-                <span className="text-green-600">Đặc Biệt</span>
+                Bốn Khu Vực <span className="text-green-600">Đặc Biệt</span>
               </h2>
               <p className="text-lg leading-relaxed text-gray-600">
                 Mỗi đoạn đường mang đến những trải nghiệm khác nhau trong cùng một hành trình
@@ -335,9 +330,7 @@ export default function LazyRiverPage() {
                 Thông số kỹ thuật
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Chi Tiết
-                <br />
-                <span className="text-blue-600">Kỹ Thuật</span>
+                Chi Tiết <span className="text-blue-600">Kỹ Thuật</span>
               </h2>
             </div>
           </div>
@@ -376,9 +369,7 @@ export default function LazyRiverPage() {
                 Nguyên tắc thiết kế
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Triết Lý
-                <br />
-                <span className="text-purple-600">Thiết Kế</span>
+                Triết Lý <span className="text-purple-600">Thiết Kế</span>
               </h2>
             </div>
           </div>
@@ -411,9 +402,7 @@ export default function LazyRiverPage() {
                 Lợi ích sức khỏe
               </div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl lg:text-5xl">
-                Thư Giãn
-                <br />
-                <span className="text-green-600">Toàn Diện</span>
+                Thư Giãn <span className="text-green-600">Toàn Diện</span>
               </h2>
               <p className="text-lg leading-relaxed text-gray-600">
                 Sông lười mang lại nhiều lợi ích tích cực cho sức khỏe thể chất và tinh thần
@@ -438,7 +427,7 @@ export default function LazyRiverPage() {
       </Section>
 
       {/* Navigation to other services */}
-      <Section padding="xl" background="white">
+      {/* <Section padding="xl" background="white">
         <div className="space-y-8">
           <h2 className="text-center text-3xl font-bold text-gray-900">Các Dịch Vụ Khác</h2>
           <div className="grid gap-6 md:grid-cols-3">
@@ -471,11 +460,11 @@ export default function LazyRiverPage() {
             </Link>
           </div>
         </div>
-      </Section>
+      </Section> */}
 
       {/* CTA Section */}
       <CTASection
-        title="Muốn có sông lười riêng tại resort của bạn?"
+        title="Bạn muốn sông lười riêng tại resort?"
         description="Liên hệ để được thiết kế dòng sông thư giãn độc đáo, mang lại trải nghiệm khó quên cho khách hàng."
         buttons={[
           {
@@ -491,7 +480,6 @@ export default function LazyRiverPage() {
             variant: "secondary",
           },
         ]}
-        gradient="from-teal-600 to-cyan-700"
       />
     </main>
   );

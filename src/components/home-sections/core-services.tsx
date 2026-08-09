@@ -29,7 +29,7 @@ export function CoreServices() {
     <Section
       ref={elementRef}
       padding="xl"
-      background="muted"
+      background="soft"
       className="w-full max-w-full overflow-hidden"
     >
       <motion.div
@@ -138,6 +138,7 @@ export function CoreServices() {
         {/* CTA Section */}
         <motion.div variants={fadeInUp} className="text-center">
           <CTASection
+            padding="none"
             title="Bạn cần tư vấn dịch vụ phù hợp?"
             description="Đội ngũ chuyên gia của chúng tôi sẵn sàng tư vấn miễn phí để tìm ra giải pháp tối ưu cho dự án của bạn."
             buttons={[
@@ -150,7 +151,6 @@ export function CoreServices() {
               },
               { label: "Xem tất cả dịch vụ", href: "/dich-vu", variant: "secondary" },
             ]}
-            gradient="from-blue-600 to-blue-700"
           />
         </motion.div>
       </motion.div>

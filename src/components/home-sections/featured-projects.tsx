@@ -17,6 +17,7 @@ import {
   staggerContainer,
   staggerItem,
 } from "@/utils/animations";
+import { CTASection } from "../shared";
 
 const statusLabels = {
   completed: "Hoàn thành",
@@ -101,19 +102,6 @@ export function FeaturedProjects() {
                       {statusLabels[project.status]}
                     </Badge>
                   </div>
-
-                  {/* View Project Button */}
-                  <div className="absolute bottom-4 right-4 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                    <Button
-                      size="sm"
-                      className="rounded-full bg-white/90 text-gray-900 hover:bg-white"
-                    >
-                      <Link href={`/du-an/${project.id}`}>
-                        Xem chi tiết
-                        <ArrowRight className="ml-2 h-4 w-4" />
-                      </Link>
-                    </Button>
-                  </div>
                 </div>
 
                 {/* Decorative Elements */}
@@ -135,7 +123,7 @@ export function FeaturedProjects() {
                 </div>
 
                 {/* Project Details */}
-                <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+                <div className="grid grid-cols-2 gap-4">
                   {project.location && (
                     <div className="flex items-center space-x-3 rounded-lg bg-gray-50 p-3">
                       <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-blue-100">
@@ -187,10 +175,7 @@ export function FeaturedProjects() {
 
                 {/* CTA Button */}
                 <div className="flex flex-col gap-4 sm:flex-row">
-                  <Button
-                    size="lg"
-                    className="rounded-full bg-green-600 px-8 py-6 text-lg font-semibold text-white hover:bg-green-700"
-                  >
+                  <Button size="lg" variant={"secondary"}>
                     <Link href={`/du-an/${project.id}`} className="flex items-center gap-2">
                       Xem chi tiết dự án
                       <ArrowRight className="h-5 w-5" />
@@ -204,26 +189,20 @@ export function FeaturedProjects() {
 
         {/* View All Projects CTA */}
         <motion.div variants={fadeInUp} className="text-center">
-          <div className="rounded-2xl bg-gradient-to-r from-green-50 to-blue-50 p-8 md:p-12">
-            <div className="space-y-6">
-              <h3 className="text-2xl font-bold text-gray-900 md:text-3xl">
-                Khám phá thêm nhiều dự án khác
-              </h3>
-              <p className="mx-auto max-w-2xl text-lg text-gray-600">
-                Chúng tôi đã thực hiện hơn 150 dự án thành công. Xem toàn bộ danh sách để tìm hiểu
-                thêm về kinh nghiệm và năng lực của chúng tôi.
-              </p>
-              <Button
-                size="lg"
-                className="rounded-full bg-gray-900 px-8 py-6 text-lg font-semibold text-white hover:bg-gray-800"
-              >
-                <Link href="/du-an" className="flex items-center gap-2">
-                  Xem tất cả dự án
-                  <ArrowRight className="h-5 w-5" />
-                </Link>
-              </Button>
-            </div>
-          </div>
+          <CTASection
+            title="Khám phá thêm nhiều dự án khác"
+            description="Chúng tôi đã thực hiện hơn 150 dự án thành công. Xem toàn bộ danh sách để tìm hiểu
+                thêm về kinh nghiệm và năng lực của chúng tôi."
+            buttons={[
+              {
+                label: "Xem tất cả dự án",
+                href: "/du-an",
+                variant: "primary",
+                icon: <ArrowRight className="h-4 w-4" />,
+                iconDirection: "right",
+              },
+            ]}
+          />
         </motion.div>
       </motion.div>
     </Section>
