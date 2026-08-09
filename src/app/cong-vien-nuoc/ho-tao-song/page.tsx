@@ -5,6 +5,7 @@ import { ArrowRight, Waves, Shield, Gauge, Users, CheckCircle, Info, Clock } fro
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
+import { ROUTES_IMAGE } from "@/constants";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Hồ Tạo Sóng - Thiết Kế & Thi Công Công Nghệ Hiện Đại | Nguyễn Duy",
@@ -69,7 +70,7 @@ const waveTechnologies = [
       "Bảo trì đơn giản",
     ],
     suitable: "Hồ tạo sóng lớn, công viên nước cao cấp",
-    image: "/images/services/cong-vien-nuoc/ho-tao-song/gallery-01.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.HO_TAO_SONG}/gallery-01.jpg`,
   },
   {
     name: "Paddle System",
@@ -82,7 +83,7 @@ const waveTechnologies = [
       "Dễ dàng nâng cấp",
     ],
     suitable: "Hồ tạo sóng vừa và nhỏ, resort",
-    image: "/images/services/cong-vien-nuoc/ho-tao-song/gallery-02.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.HO_TAO_SONG}/gallery-02.jpg`,
   },
 ];
 
@@ -198,7 +199,7 @@ export default function WavePoolPage() {
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/cong-vien-nuoc/ho-tao-song/hero.jpg"
+              src={`${ROUTES_IMAGE.CONG_VIEN_NUOC.HO_TAO_SONG}/hero.jpg`}
               alt="Hồ tạo sóng hiện đại"
               fill
               className="object-cover"

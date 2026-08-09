@@ -1,9 +1,11 @@
+import { ROUTES_IMAGE } from "@/constants";
+
 export const mountainTypes = [
   {
     type: "Núi Đá Truyền Thống",
     title: "Phong Cách Á Đông",
     description: "Mô phỏng các dãy núi đá vôi Việt Nam với hình dáng độc đáo và thực vật bản địa",
-    image: "/images/services/ho-va-nui/nui-nhan-tao/gallery-02.jpg",
+    image: `${ROUTES_IMAGE.HO_VA_NUI.NUI_NHAN_TAO}/gallery-02.jpg`,
     features: ["Đá vôi tự nhiên", "Thực vật nhiệt đới", "Hang động nhỏ", "Suối nước tự nhiên"],
     suitable: "Resort, công viên, khu đô thị",
     height: "5-30m",
@@ -12,7 +14,7 @@ export const mountainTypes = [
     type: "Núi Đá Hiện Đại",
     title: "Phong Cách Đương Đại",
     description: "Thiết kế hiện đại kết hợp giữa đá tự nhiên và kiến trúc đương đại",
-    image: "/images/services/ho-va-nui/nui-nhan-tao/gallery-01.jpg",
+    image: `${ROUTES_IMAGE.HO_VA_NUI.NUI_NHAN_TAO}/gallery-01.jpg`,
     features: [
       "Đá granite cao cấp",
       "Hệ thống LED tích hợp",

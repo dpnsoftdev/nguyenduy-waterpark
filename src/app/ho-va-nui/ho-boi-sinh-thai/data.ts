@@ -1,9 +1,11 @@
+import { ROUTES_IMAGE } from "@/constants";
+
 export const ecoPoolTypes = [
   {
     type: "Natural Pool",
     title: "Hồ Bơi Tự Nhiên Hoàn Toàn",
     description: "Thiết kế mô phỏng hồ nước tự nhiên với cảnh quan xung quanh hoàn toàn xanh",
-    image: "/images/services/ho-va-nui/ho-boi-sinh-thai/gallery-01.jpg",
+    image: `${ROUTES_IMAGE.HO_VA_NUI.HO_BOI_SINH_THAI}/gallery-01.jpg`,
     features: [
       "100% thực vật thủy sinh",
       "Không có hóa chất",
@@ -17,7 +19,7 @@ export const ecoPoolTypes = [
     type: "Bio Pool",
     title: "Hồ Bơi Sinh Học Hiện Đại",
     description: "Kết hợp giữa công nghệ lọc sinh học hiện đại và thiết kế thẩm mỹ đương đại",
-    image: "/images/services/ho-va-nui/ho-boi-sinh-thai/gallery-02.jpg",
+    image: `${ROUTES_IMAGE.HO_VA_NUI.HO_BOI_SINH_THAI}/gallery-02.jpg`,
     features: [
       "Thiết kế hiện đại",
       "Hệ thống lọc tự động",

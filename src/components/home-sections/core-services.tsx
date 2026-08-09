@@ -121,7 +121,7 @@ export function CoreServices() {
                       className="h-auto w-full justify-center rounded-lg p-2 text-blue-600 transition-all duration-200 hover:bg-blue-50 hover:text-blue-700 sm:justify-between sm:p-3"
                     >
                       <Link
-                        href={`/dich-vu/${service.id}`}
+                        href={service.href || ""}
                         className="flex w-full items-center justify-center gap-2"
                       >
                         <span className="text-sm font-semibold sm:text-base">Tìm hiểu thêm</span>

@@ -58,6 +58,7 @@ export interface Service {
   icon: string;
   features?: string[];
   image?: string;
+  href?: string;
 }
 
 // News/Article types

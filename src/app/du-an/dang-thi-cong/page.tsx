@@ -24,7 +24,7 @@ export default function InProgressProjectsPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="mx-auto mb-16 max-w-4xl text-center">
           <div className="space-y-6">
             <div className="inline-flex items-center rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-800">
@@ -358,7 +358,6 @@ export default function InProgressProjectsPage() {
           { label: "Liên hệ tư vấn", href: "/lien-he", variant: "primary" },
           { label: "Xem tất cả dự án", href: "/du-an", variant: "secondary" },
         ]}
-        gradient="from-blue-600 to-blue-700"
         background="white"
       />
     </main>

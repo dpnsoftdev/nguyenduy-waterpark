@@ -42,7 +42,7 @@ export function Header() {
               <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg bg-blue-600 sm:h-10 sm:w-10 lg:h-12 lg:w-12">
                 <span className="text-base font-bold text-white sm:text-lg lg:text-xl">ND</span>
               </div>
-              <div className="hidden min-w-0 sm:block">
+              <div className="min-w-0 sm:block">
                 <h1 className="truncate text-sm font-bold text-gray-900 sm:text-base lg:text-xl">
                   {companyInfo.name}
                 </h1>

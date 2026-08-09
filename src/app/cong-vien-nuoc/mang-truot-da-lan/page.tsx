@@ -5,6 +5,7 @@ import { ArrowRight, Zap, Shield, Gauge, Users, CheckCircle } from "lucide-react
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
+import { ROUTES_IMAGE } from "@/constants";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Máng Trượt Đa Làn - Thiết Kế & Thi Công Chuyên Nghiệp | Nguyễn Duy",
@@ -40,7 +41,7 @@ const slideTypes = [
     name: "Tube Slides",
     title: "Máng Trượt Phao Đơn/Đôi",
     description: "Trượt bằng phao cao su với các đoạn cong thú vị và an toàn",
-    image: "/images/services/cong-vien-nuoc/mang-truot-da-lan/gallery-01.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.MANG_TRUOT_DA_LAN}/gallery-01.jpg`,
     features: [
       "Phao đơn hoặc đôi",
       "Đường kính ống 2.5-3m",
@@ -50,6 +51,7 @@ const slideTypes = [
     suitable: "Cả gia đình, mọi lứa tuổi",
   },
 ];
+
 const slideSpecs = [
   {
     category: "Kích thước & Thiết kế",
@@ -119,7 +121,7 @@ export default function WaterSlidesPage() {
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/cong-vien-nuoc/mang-truot-da-lan/hero.jpg"
+              src={`${ROUTES_IMAGE.CONG_VIEN_NUOC.MANG_TRUOT_DA_LAN}/hero.jpg`}
               alt="Máng trượt nước đa làn"
               fill
               className="object-cover"

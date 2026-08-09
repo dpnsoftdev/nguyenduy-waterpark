@@ -74,10 +74,10 @@ export function MobileNavigation({ isOpen, onClose, items }: MobileNavigationPro
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 shadow-lg">
                   <span className="text-sm font-bold text-white">ND</span>
                 </div>
-                <div>
+                {/* <div>
                   <h2 className="text-base font-bold text-gray-900">{companyInfo.name}</h2>
                   <p className="text-xs text-gray-600">{companyInfo.slogan}</p>
-                </div>
+                </div> */}
               </div>
             </SheetTitle>
           </SheetHeader>

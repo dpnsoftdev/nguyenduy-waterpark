@@ -15,6 +15,7 @@ import {
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
+import { ROUTES_IMAGE } from "@/constants";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Nhà Liên Hoàn - Khu Vui Chơi Đa Tầng An Toàn Cho Trẻ Em | Nguyễn Duy",
@@ -159,7 +160,7 @@ export default function MultiLevelPlayPage() {
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/cong-vien-nuoc/nha-lien-hoan/hero.jpg"
+              src={`${ROUTES_IMAGE.CONG_VIEN_NUOC.NHA_LIEN_HOAN}/hero.jpg`}
               alt="Nhà liên hoàn khu vui chơi trẻ em"
               fill
               className="object-cover"

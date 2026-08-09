@@ -6,6 +6,7 @@ import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
 import { Button } from "@/components/ui/button";
+import { ROUTES_IMAGE } from "@/constants";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Công Viên Nước - Thiết Kế & Thi Công Chuyên Nghiệp | Nguyễn Duy",
@@ -34,7 +35,7 @@ const waterParkServices = [
     title: "Hồ Tạo Sóng",
     description:
       "Hồ bơi tạo sóng hiện đại với công nghệ tiên tiến, mang lại trải nghiệm như tại bãi biển",
-    image: "/images/services/cong-vien-nuoc/ho-tao-song/hero.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.HO_TAO_SONG}/hero.jpg`,
     href: "/cong-vien-nuoc/ho-tao-song",
     features: [
       "Sóng cao tối đa 2.5m",
@@ -46,7 +47,7 @@ const waterParkServices = [
     id: "mang-truot-da-lan",
     title: "Máng Trượt Đa Làn",
     description: "Các loại máng trượt đa dạng từ tốc độ cao đến gia đình, phù hợp mọi lứa tuổi",
-    image: "/images/services/cong-vien-nuoc/mang-truot-da-lan/hero.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.MANG_TRUOT_DA_LAN}/hero.jpg`,
     href: "/cong-vien-nuoc/mang-truot-da-lan",
     features: ["Độ cao tối đa 25m", "Tốc độ 40km/h", "Chất liệu composite chống trơn trượt"],
   },
@@ -54,7 +55,7 @@ const waterParkServices = [
     id: "nha-lien-hoan",
     title: "Nhà Liên Hoàn",
     description: "Khu vui chơi đa tầng dành cho trẻ em với nhiều hoạt động hấp dẫn và an toàn",
-    image: "/images/services/cong-vien-nuoc/nha-lien-hoan/hero.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.NHA_LIEN_HOAN}/hero.jpg`,
     href: "/cong-vien-nuoc/nha-lien-hoan",
     features: ["3-4 tầng vui chơi", "Chất liệu thân thiện trẻ em", "Hệ thống phun nước đa dạng"],
   },
@@ -62,7 +63,7 @@ const waterParkServices = [
     id: "song-luoi",
     title: "Sông Lười",
     description: "Dòng sông nhân tạo chảy êm đềm để thư giãn và tận hưởng không gian yên tĩnh",
-    image: "/images/services/cong-vien-nuoc/song-luoi/hero.jpg",
+    image: `${ROUTES_IMAGE.CONG_VIEN_NUOC.SONG_LUOI}/hero.jpg`,
     href: "/cong-vien-nuoc/song-luoi",
     features: ["Chiều dài 500-800m", "Độ sâu 1.2m", "Tốc độ chảy 0.5m/s"],
   },

@@ -67,7 +67,7 @@ export default function EcoResortPage() {
   return (
     <main className="min-h-screen">
       {/* Hero Section */}
-      <Section padding="xl" background="transparent" className="pt-32 sm:pt-40">
+      <Section padding="xl" background="transparent">
         <div className="mx-auto mb-16 max-w-4xl text-center">
           <div className="space-y-6">
             <div className="inline-flex items-center rounded-full bg-green-100 px-4 py-2 text-sm font-semibold text-green-800">

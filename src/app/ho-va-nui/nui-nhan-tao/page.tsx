@@ -13,6 +13,7 @@ import {
   technicalSpecs,
   waterfallIntegration,
 } from "./data";
+import { ROUTES_IMAGE } from "@/constants";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Núi Nhân Tạo - Thiết Kế & Thi Công Cảnh Quan Núi Đá Tự Nhiên | Nguyễn Duy",
@@ -44,7 +45,7 @@ export default function ArtificialMountainPage() {
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/ho-va-nui/nui-nhan-tao/hero.jpg"
+              src={`${ROUTES_IMAGE.HO_VA_NUI.NUI_NHAN_TAO}/hero.jpg`}
               alt="Núi nhân tạo cảnh quan"
               fill
               className="object-cover"

@@ -15,6 +15,7 @@ import {
 import { generateMetadata as generateSEOMetadata } from "@/utils/seo";
 import { Section } from "@/components/layout/section";
 import { CTASection } from "@/components/shared";
+import { ROUTES_IMAGE } from "@/constants";
 
 export const metadata: Metadata = generateSEOMetadata({
   title: "Sông Lười - Dòng Sông Thư Giãn Nhân Tạo Độc Đáo | Nguyễn Duy",
@@ -177,7 +178,7 @@ export default function LazyRiverPage() {
         <div className="relative">
           <div className="absolute inset-0 -z-10">
             <Image
-              src="/images/services/cong-vien-nuoc/song-luoi/hero.jpg"
+              src={`${ROUTES_IMAGE.CONG_VIEN_NUOC.SONG_LUOI}/hero.jpg`}
               alt="Sông lười thư giãn"
               fill
               className="object-cover"

@@ -1,4 +1,5 @@
 import { Service } from "@/types/global";
+import { ROUTES_APP } from "@/constants";
 
 export const mainServices: Service[] = [
   {
@@ -14,6 +15,7 @@ export const mainServices: Service[] = [
       "Hoàn thiện nội thất",
     ],
     image: "/images/services/construction.jpg",
+    href: ROUTES_APP.DU_AN.ROOT,
   },
   {
     id: "design",
@@ -27,6 +29,7 @@ export const mainServices: Service[] = [
       "Lập hồ sơ pháp lý",
     ],
     image: "/images/services/design.jpg",
+    href: ROUTES_APP.DU_AN.DANG_TU_VAN_THIET_KE,
   },
   {
     id: "eco-resort",
@@ -40,6 +43,7 @@ export const mainServices: Service[] = [
       "Bảo tồn đa dạng sinh học",
     ],
     image: "/images/services/eco-resort-hero.jpg",
+    href: ROUTES_APP.ECO_RESORT.ROOT,
   },
   {
     id: "landscape",
@@ -47,7 +51,7 @@ export const mainServices: Service[] = [
     description: "Thiết kế và thi công cảnh quan sân vườn đẹp mắt, hài hòa với thiên nhiên",
     icon: "tree-pine",
     features: ["Thiết kế sân vườn", "Hệ thống tưới tự động", "Trồng cây xanh", "Làm đường đi bộ"],
-    image: "/images/services/landscape.jpg",
+    href: ROUTES_APP.ECO_RESORT.CANH_QUAN_SAN_VUON,
   },
   {
     id: "waterpark",
@@ -56,6 +60,7 @@ export const mainServices: Service[] = [
     icon: "waves",
     features: ["Hồ bơi tạo sóng", "Máng trượt nước", "Sông lười", "Khu vui chơi trẻ em"],
     image: "/images/services/waterpark.jpg",
+    href: ROUTES_APP.CONG_VIEN_NUOC.ROOT,
   },
   {
     id: "eco-pool",
@@ -69,6 +74,7 @@ export const mainServices: Service[] = [
       "Hệ thống tuần hoàn nước",
     ],
     image: "/images/services/eco-pool.jpg",
+    href: ROUTES_APP.HO_VA_NUI.HO_BOI_SINH_THAI,
   },
 ];
 
@@ -82,19 +88,19 @@ export const serviceCategories = [
         id: "landscape-garden",
         title: "Cảnh quan sân vườn",
         description: "Thiết kế và thi công cảnh quan sân vườn cho khu nghỉ dưỡng",
-        href: "/eco-resort/canh-quan-san-vuon",
+        href: ROUTES_APP.ECO_RESORT.CANH_QUAN_SAN_VUON,
       },
       {
         id: "green-park",
         title: "Công viên cây xanh",
         description: "Xây dựng không gian xanh, thân thiện môi trường",
-        href: "/eco-resort/cong-vien-cay-xanh",
+        href: ROUTES_APP.ECO_RESORT.CONG_VIEN_CAY_XANH,
       },
       {
         id: "eco-tourism",
         title: "Khu du lịch sinh thái",
         description: "Phát triển khu du lịch sinh thái bền vững",
-        href: "/eco-resort/khu-du-lich-sinh-thai",
+        href: ROUTES_APP.ECO_RESORT.KHU_DU_LICH_SINH_THAI,
       },
     ],
   },
@@ -107,25 +113,25 @@ export const serviceCategories = [
         id: "wave-pool",
         title: "Hồ tạo sóng",
         description: "Thiết kế và thi công hồ bơi tạo sóng chuyên nghiệp",
-        href: "/cong-vien-nuoc/ho-tao-song",
+        href: ROUTES_APP.CONG_VIEN_NUOC.HO_TAO_SONG,
       },
       {
         id: "water-slide",
         title: "Máng trượt đa làn",
         description: "Thi công các loại máng trượt nước đa dạng",
-        href: "/cong-vien-nuoc/mang-truot-da-lan",
+        href: ROUTES_APP.CONG_VIEN_NUOC.MANG_TRUOT_DA_LAN,
       },
       {
         id: "multi-level-house",
         title: "Nhà liên hoàn",
         description: "Xây dựng khu vui chơi nhiều tầng cho trẻ em",
-        href: "/cong-vien-nuoc/nha-lien-hoan",
+        href: ROUTES_APP.CONG_VIEN_NUOC.NHA_LIEN_HOAN,
       },
       {
         id: "lazy-river",
         title: "Sông lười",
         description: "Thi công dòng sông lười thư giãn",
-        href: "/cong-vien-nuoc/song-luoi",
+        href: ROUTES_APP.CONG_VIEN_NUOC.SONG_LUOI,
       },
     ],
   },
@@ -138,13 +144,13 @@ export const serviceCategories = [
         id: "artificial-mountain",
         title: "Núi nhân tạo",
         description: "Thiết kế và thi công núi nhân tạo độc đáo",
-        href: "/ho-va-nui/nui-nhan-tao",
+        href: ROUTES_APP.HO_VA_NUI.NUI_NHAN_TAO,
       },
       {
         id: "eco-swimming-pool",
         title: "Hồ bơi sinh thái",
         description: "Xây dựng hồ bơi sinh thái tự nhiên",
-        href: "/ho-va-nui/ho-boi-sinh-thai",
+        href: ROUTES_APP.HO_VA_NUI.HO_BOI_SINH_THAI,
       },
     ],
   },
