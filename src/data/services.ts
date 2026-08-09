@@ -1,5 +1,5 @@
 import { Service } from "@/types/global";
-import { ROUTES_APP } from "@/constants";
+import { ROUTES_APP, ROUTES_IMAGE } from "@/constants";
 
 export const mainServices: Service[] = [
   {
@@ -51,6 +51,7 @@ export const mainServices: Service[] = [
     description: "Thiết kế và thi công cảnh quan sân vườn đẹp mắt, hài hòa với thiên nhiên",
     icon: "tree-pine",
     features: ["Thiết kế sân vườn", "Hệ thống tưới tự động", "Trồng cây xanh", "Làm đường đi bộ"],
+    image: `${ROUTES_IMAGE.ECO_RESORT.CANH_QUAN_SAN_VUON}/hero.jpg`,
     href: ROUTES_APP.ECO_RESORT.CANH_QUAN_SAN_VUON,
   },
   {
