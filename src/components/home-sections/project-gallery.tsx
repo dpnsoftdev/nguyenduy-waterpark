@@ -92,14 +92,6 @@ export function ProjectGallery() {
     .slice(0, 12); // Limit to 12 items for performance
 
   // Debug logging - remove in production
-  console.log("Gallery Debug Info:", {
-    allProjects: allProjects.length,
-    filteredProjects: filteredProjects.length,
-    filteredProjectsWithImages: filteredProjects.filter((p) => p.images && p.images.length > 0)
-      .length,
-    galleryItems: galleryItems.length,
-    firstFewItems: galleryItems.slice(0, 3),
-  });
 
   return (
     <Section ref={elementRef} padding="xl" background="white">
